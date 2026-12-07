@@ -1,0 +1,8 @@
+{
+  "name": "mme-skills",
+  "description": "Claude skills for scientific writing.",
+  "author": {
+    "name": "Danylo Krasii"
+  },
+  "license": "MIT"
+}

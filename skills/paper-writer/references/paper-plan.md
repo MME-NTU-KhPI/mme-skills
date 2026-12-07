@@ -1,0 +1,105 @@
+# The structure plan
+
+The structure plan is the paper before its text: the chapters and subsections under the names that they carry in the paper, the content of each in bullets, and each equation, figure and table at its place. The main session writes it with the user. The user approves it, and the mentor often reads it before any chapter.
+
+It comes first because a wrong structure costs little in a plan and a whole pass of the team in the text. The mentor's four comments on the structure plan of one paper (M47 to M50, 2026-11-28) merged two chapters, joined the data sections into one and put the final model before its components. Each of them changes whole chapters.
+
+It is not the work plan of the study (the experiments that are left, their order, their cost). Say "the structure plan", so that nobody mixes the two.
+
+## When it is needed
+
+| the request | the plan |
+|---|---|
+| draft a whole paper | always, before the brief is completed and before any writer runs |
+| draft one chapter or one section | when the paper has no approved plan. If the user wants no more, the plan gives every chapter by its heading and the requested chapter in full |
+| revise, and chapters move, merge, split or get new names | revise the plan first, and get a new approval |
+| revise the style, review, a small edit | no plan: the text exists already |
+| "plan the paper", "an outline", "which chapters", "what goes where" | this is the Plan mode itself |
+
+When the user says in the request that the structure is approved or fixed ("the plan is approved, write section 5.2"), that is the user's word. Record it in the brief and go on.
+
+## Where it stands
+
+A file beside the paper brief (`<paper folder>/structure-plan.md`), or the page that the user names, for example a Notion page that the mentor reads. The user edits the plan by hand between your edits. Read it again before each change, and keep what the user changed or deleted.
+
+## What to collect before you write it
+
+1. **The venue** and its limits (pages, words of the abstract). Ask, if the user has not named it.
+2. **The chapter names of the venue.** Read the headings of five or more recent papers of the venue, page by page (the user may name a folder with them). A search by pattern misses headings, so read them. Note where the review of the literature and the aim stand, whether the results and the discussion are merged, which chapters are named by their topic, and how the last chapter is named. With no such papers, use the template (`template.md`).
+3. **The size** of the whole paper, from the user, and whether the paper has a supplement. The size decides how many sections the paper can hold. Record it in the paper brief, not in the plan.
+4. **The final model** in one line, and each component that the study compared with an alternative (M50). Without them the methods and the results cannot be ordered.
+5. **The chapters that the user requires**, for example a chapter on the software that made the data.
+6. **What exists already.** For each equation, figure and table of an earlier draft: its number there. For each figure outside the draft: whether its image is rendered.
+
+Ask the user for what is missing in one round, with a recommendation for each point.
+
+## The form
+
+These are rules of 2026-11-26, written after a mentor did not accept a plan whose headings only described the content.
+
+- **Headings are final names.** Every heading is the name that the chapter or subsection carries in the paper, with its number. A heading that describes content is a fault: "Aim, tasks and novelty", "Local stresses in polycrystals and the need for many solutions".
+- **Bullets, not paragraphs.** Under each heading, bullets say what the section holds. A bullet that names its subject opens with the subject in bold before a colon: "**The method**: ...", "**The data**: ...".
+- **Each equation, figure and table stands at its place**, as a nested bullet under the bullet that it serves. It opens in bold with its kind and its state: "**Figure (draft 4)**", "**Equations (draft 9 to 11)**", "**Table (rendered)**", "**Table (new)**", "**Figure (new, optional)**". The state "draft" means that the item stands in the present draft under that number, "rendered" that the image or the table exists outside the draft, and "new" that somebody must make it. One line after the bold lead says what the item shows.
+- **No list of figures and tables** at the end of a section, and no empty line such as "Figures and tables: none".
+- **Nothing beside the structure.** No block on how to read the plan and no line on the size (both were removed from the plan of one paper). No content of the work log (study names, job numbers, dates of runs). No result number, except one that a decision on the structure needs.
+
+The head of the plan is the working title and the venue. The chapters follow in their order.
+
+A short example of the form:
+
+    ## 3 The surrogate model
+
+    ### 3.1 The final model
+    - **The scheme**: one pass of the network and the correction loop around it.
+      - **Figure (draft 2)**: the scheme of the model, with the blocks named as in the text.
+    - **The input**: the conductivity field and the residual of the heat balance.
+      - **Equation (draft 7)**: the residual.
+    - **The settings**: the widths, the number of steps and the activation.
+      - **Table (new)**: the settings of the final model.
+
+    ### 3.2 Training of the final model
+    - **The loss**: the ground-truth term and the energy term.
+      - **Equations (draft 8 to 10)**: the two terms and their sum.
+    - **The procedure**: the schedule and the stop rule, as numbered steps.
+
+## The checks before the user sees it
+
+Each answer must be yes. The first four are the mentor's own comments on a plan.
+
+1. **From big to small (M50).** The method chapter presents the final model first: its scheme, its architecture, its training and its settings. The results give the effect of each component in one table, against the alternative that the study tried.
+2. **Only the final result (M48).** One kind of content has one section: the creation of the data is one section with one table of the data sets. No section tells the history of the study or a variant that entered no result.
+3. **Few chapters (M49).** The results of one model stand in one chapter, and the application of the model is a section of that chapter.
+4. **Texture (M47).** Each subsection of the methods and of the results has at least one equation, figure or table as a nested bullet. Settings stand in a table, a procedure in a scheme or in numbered steps, and a compared quantity in a display.
+5. **The names.** Every heading can stand in the paper as it is, and the names follow the papers of the venue or the template.
+6. **The tasks.** The aim, the tasks and the novelty have their place. Each task has a section of the results that answers it (`chapters/problem-statement.md`, `chapters/conclusions.md`).
+7. **The order.** A section needs only what the sections before it define (`common.md`, section 4).
+8. **The items exist.** Each item marked "draft" or "rendered" exists under that number or in that file. Each item marked "new" has its data in the record of the study. No figure is rendered for a plan without the user's word.
+9. **The size.** The sections fit the size that the user gave. A paper that is too long loses sections in the plan, not sentences in the text.
+
+Report to the user each check that fails and that you cannot repair without a decision.
+
+## The approval
+
+Show the plan to the user, and ask for the approval in plain words. The user may show it to the mentor first. Only the user's word approves a plan. Your own check does not, and neither does the silence of the user.
+
+The paper brief records the state in its section "Structure plan": the place of the plan, and then one of two lines.
+
+    Approved by the user on <date>.
+    Not approved yet.
+
+Write the first line only after the user's word, with the date of that word. A writer agent that is dispatched in the draft mode reads this section. Without the first line it writes nothing and returns "The structure plan comes first". When that happens, do not dispatch the writer again and do not write the line yourself: finish the plan, or ask the user to approve the one that exists.
+
+A change of the structure after the approval makes a new version of the plan. Set the line back to "Not approved yet" until the user approves the new version.
+
+A comment of the mentor on a plan goes the way of every comment of the mentor (`SKILL.md`, "Maintenance"), and its check joins the list above.
+
+## From the plan to the brief
+
+After the approval, fill the paper brief from the plan:
+
+- "Chapters": one row for each chapter of the plan, with its role, its file and its size.
+- "Displays" and "Figures and tables": one row for each nested bullet of the plan.
+- "The final model and its components": from the method chapter and the component table of the plan.
+- The glossary and the notation: each name and symbol that the plan uses.
+
+The agents read the brief, not the plan. When the two disagree, the approved plan is right: correct the brief.

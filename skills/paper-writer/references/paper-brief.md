@@ -1,0 +1,81 @@
+# The paper brief
+
+One file for each paper, written by the main session with the user before any chapter agent runs. It is the guard against mismatches at their source: chapter agents work apart and do not see each other's text, so everything that two chapters must share stands here once. Every agent reads it. Only the main session changes it; an agent proposes an addition in its return. The whole-paper reviewer checks the text against it.
+
+Keep it beside the internal sources of the paper, not in a public release folder (for example `<project>/papers/<paper>/brief.md`). It is a working file and holds source paths, so it never goes into the paper.
+
+## What it holds
+
+```
+# Brief: <short title of the paper>
+
+## Venue
+<journal or conference; the reference style; the limits (abstract words, keywords, figure resolution); the mandatory end blocks; where the review stands (own chapter or inside the Introduction); whether Results and Discussion are merged (follow the template, which keeps them apart, unless the venue merges them); the forms kept once in the paper: "%" with or without a space, "(5)" or "Equation (5)", the figure label form>
+
+## Structure plan
+<the place of the plan: a file or a page>
+<one line: "Approved by the user on <date>." after the user's word, and "Not approved yet." before it (`paper-plan.md`); without the first form, a writer agent in the draft mode writes nothing>
+
+## Chapters
+| chapter | role | file | size (from the user) | state |
+<one row per chapter of the approved structure plan; the role is one of: front matter, introduction, literature review, problem statement, methods, results, discussion, conclusions>
+
+## Aim, tasks, novelty (word for word)
+The objective of this work is to ...
+1. ...
+The scientific novelty of this work lies in ...
+
+## The predicted quantity and its use
+<what the model predicts, why that quantity serves the application, and its short name, which the paper uses only after this explanation>
+
+## The criteria of a solution
+<what a solution of the problem must do: accuracy against what, cost, the data it needs, what it must respect; the review judges every approach by them>
+
+## Glossary: one name for one thing
+| thing | the name in the paper | never | first defined in |
+<the network, the solver, the data sets, the materials, the reference models, the losses, the metrics, the draws>
+<mark each name that this paper coins, as "(coined)": about five at most, each used at least three times; everything else carries the standard name of the field or a plain description (M45)>
+<mark each term of the field that the reader of the venue may not know, as "(term)": a term is exempt from the bound of level B2, and it gets a plain sentence at its first use (M46)>
+
+## Notation
+| symbol (as typeset) | meaning | unit | first defined in |
+
+## Displays
+| number | what the display defines | chapter | cited in |
+<every numbered equation; the Results cite a compared quantity by this number>
+
+## Figures and tables
+| number | what it shows | data set (set, material, count) | file | cited first in |
+<each subsection of the methods and of the results has at least one figure, table or display here, or the reason why none can carry its content (M47)>
+
+## The final model and its components
+<the final model in one line: its scheme, its network, its loss, its data; the methods present this model first and the Results show it (M50)>
+| component | the choice of the final model | the alternative that the study tried | the metric of each, with its data set | source |
+<one row for each component; this is the component table of the Results. A row whose two values come from different data sets or networks says so>
+
+## Facts ledger
+| fact or number | value with its unit | data set and condition | source (file and line, or study card) | used in |
+<every number that may appear in the paper; a number that is not here does not go into the paper>
+
+## Reasons
+| choice | the reason | source |
+<what the authors hold; a choice without a row gets the mark [reason: why <choice>?] in the text>
+
+## Limits and uses
+- <a limit that the authors accept, and what a reader cannot conclude because of it>
+- <a use of the model, with its source in the research record or a cited study>
+
+## Works to cite
+| key or number | what the work showed | what it did not do | read at (full text, abstract, metadata) |
+
+## Placeholders and open questions
+- [XX: ...]
+```
+
+## How to fill it
+
+- The structure plan comes before the brief is complete (`paper-plan.md`). The chapters, the displays, the figures and the tables come from the approved plan. Only the user's word puts the line "Approved by the user on <date>." into the brief. A brief for a review, or for a revision that keeps the structure, needs no plan.
+- From the sources of the study, not from an earlier draft: the study records, the run table, the results file, the decision record and the work log of the project; a data set that the project keeps closed stays closed.
+- For a paper that exists already (a revision or a review), extract the glossary, the notation, the figure list and the numbers from the text first, then confirm the numbers at their sources; a number without a source is listed as an open question.
+- The size of each chapter comes from the user. Ask for it when the paper is drafted; a review does not need it.
+- The user confirms the aim, the tasks and the novelty before any chapter is drafted.

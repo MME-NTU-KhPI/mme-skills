@@ -1,0 +1,5 @@
+# Packaged skill bundles are build artifacts. The source of truth is
+# skills/<name>/SKILL.md, which is reviewable in a diff.
+*.skill
+dist/
+__pycache__/

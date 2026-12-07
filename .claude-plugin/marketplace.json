@@ -1,0 +1,16 @@
+{
+  "name": "mme-skills",
+  "owner": {
+    "name": "Danylo Krasii"
+  },
+  "metadata": {
+    "description": "Claude skills for scientific writing."
+  },
+  "plugins": [
+    {
+      "name": "mme-skills",
+      "source": "./",
+      "description": "Claude skills for scientific writing."
+    }
+  ]
+}
