@@ -9,7 +9,7 @@ A skill is a folder with a `SKILL.md` file in it: instructions Claude loads when
 | Skill | Use |
 |---|---|
 | `humanizer` | Rewrites AI-sounding text so it reads naturally. |
-| `paper-writer` | Plans, drafts, revises and reviews scientific papers in plain academic English: a chapter template, a writer and a reviewer for each chapter, 50 comments of a mentor on drafts and 9 comments of journal referees as rules. A structure plan that the user approves comes before any draft. |
+| `paper-writer` | Plans, drafts, revises and reviews scientific papers in plain academic English: a chapter template, a writer and a reviewer for each chapter, 57 comments of a mentor on drafts and 9 comments of journal referees as rules. A structure plan that the user approves comes before any draft. |
 
 `paper-writer` works as a team of 17 roles: a writer and a reviewer for each of the eight chapter roles, and one reviewer of the whole paper. Each role is a short file in the folder `roles/` of the skill, so the skill folder is complete by itself and installs no agent. In Claude Code the skill starts the built-in general agent for each role. In a session that cannot start an agent, the session plays each role in turn.
 
@@ -35,7 +35,7 @@ A skill is a folder with a `SKILL.md` file in it: instructions Claude loads when
         |-- SKILL.md               # The page of the dispatcher
         |-- roles/                 # The 17 roles, one file each
         |-- references/            # The rules, loaded on demand
-        |-- scripts/               # Two check scripts for a draft
+        |-- scripts/               # Three check scripts for a draft
 ```
 
 ## Installation
@@ -89,7 +89,7 @@ The skill writes no draft before you approve the structure plan of the paper. Sa
 | Draft a paper | "Draft the paper from the approved plan." | The chapters run in the order of what depends on what, and the front matter comes last. A reviewer then reads the whole paper. | The chapter files and the open findings. |
 | Revise a text | "Improve this section." or "Rewrite chapter 3 in plain academic English." | The writer changes the wording. Every fact, number, citation and claim stays. | The revised text and one line on what changed. |
 | Make a small edit | "Shorten this caption." | The session edits a text under about 300 words itself. No agent runs. | The text. |
-| Review your draft | "Is this ready for my mentor?" or "Review chapter 5." | The reviewers of the chapters and the reviewer of the whole paper read it. Nothing is rewritten. | One report: each finding with its code (A1 to D3), its place and its fix. |
+| Review your draft | "Is this ready for my mentor?" or "Review chapter 5." | The reviewers of the chapters and the reviewer of the whole paper read it. Nothing is rewritten. | One report: each finding with its code (A1 to D4), its place and its fix. |
 | Review a finished paper | "Review this paper." with the PDF or the files. | The session first extracts a short brief from the paper, then starts the reviewers. | The same report. The numbers are checked only against each other inside the paper. |
 | Apply a report | "Fix A1 and C4." | The writers apply the named findings. | The changed files. |
 | Check the language and the texture | "Run the register check and the texture check on the chapters." | Two scripts measure the language level (B2) and the share of prose against figures, tables and formulas. | Two short tables of numbers. |

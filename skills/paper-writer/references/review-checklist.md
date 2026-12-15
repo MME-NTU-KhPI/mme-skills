@@ -12,7 +12,7 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | A4 | fair comparisons: a reference value or a baseline, and why it is fair; a time or cost comparison of a learned model counts its data, its training and its retraining (R3) | `chapters/results.md`, `chapters/methods.md` |
 | A5 | enough to repeat the work | `chapters/methods.md` |
 | A6 | the literature review argues; a contrast sentence after each group (M1) | `chapters/literature-review.md` |
-| A7 | the data story, once and in order (M2, M11, M15) | `chapters/methods.md` |
+| A7 | the data story, once and in order (M2, M11, M15); the data shown by one or two samples with their fields and by statistics (M53) | `chapters/methods.md` |
 | A8 | reference models and baselines defined in their own sentence; one setting of a reference justified (M10, M33, M40) | `chapters/methods.md`, `chapters/problem-statement.md`, `chapters/results.md` |
 | A9 | every trained material or data set is reported, or named as left out (M4) | `chapters/results.md`, `chapters/problem-statement.md` |
 | A10 | the predicted quantity is explained with its use before the aim (M23) | `chapters/introduction.md` |
@@ -20,6 +20,8 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | A12 | the final model first, as a whole; the effect of each component in one table against its alternative; the results show the final model (M50) | `chapters/methods.md`, `chapters/results.md`, `whole-paper.md` |
 | A13 | the practical use: the objects or users of the result, the field of application, why the method suits that use, and where the time matters if the paper offers speed (R1) | `chapters/introduction.md`, `whole-paper.md` |
 | A14 | how far each result extends: the other objects, materials, shapes or architectures, and the numbers that hold for the tested conditions only (R2) | `chapters/conclusions.md`, `whole-paper.md` |
+| A15 | the result itself has a figure, not only its agreement with a reference; an iterative method shows its field at its steps (M56) | `chapters/results.md`, `whole-paper.md` |
+| A16 | the own software that a result uses: its name, its purpose, its link and a picture of its own (M57) | `chapters/methods.md`, `common.md` section 7 |
 
 ## C. Evidence and consistency
 
@@ -32,12 +34,12 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | C5 | nothing new in the Conclusions | `chapters/conclusions.md` |
 | C6 | every number from a named source | `common.md` |
 | C7 | claims match the evidence | `common.md` |
-| C8 | captions, columns and blocks (M4, M41, M42, M43) | `common.md` section 7, `chapters/results.md` |
+| C8 | captions, columns and blocks; a load case with its physical name beside its symbol (M4, M41, M42, M43, M55) | `common.md` section 7, `chapters/results.md` |
 | C9 | one term for one thing | `common.md`, `whole-paper.md` |
-| C10 | equations: introduced, derived, one relation per display, a "where" clause that only defines; compared quantities as numbered displays; procedures as steps (M3, M13, M14, M37, M38) | `chapters/methods.md` |
+| C10 | equations: introduced, derived, one relation per display, a "where" clause that only defines; compared quantities as numbered displays; procedures as steps; a theory with its purpose, whole or cut to what is used; the objective first, as one formula (M3, M13, M14, M37, M38, M51, M52) | `chapters/methods.md` |
 | C11 | conventions once, with what follows from them (M12, M15) | `chapters/methods.md` |
 | C12 | vectors and components in a display; limits over and under; a stress weighted by strains (M24, M28, M44) | `chapters/methods.md` |
-| C13 | the scheme and its paragraph agree (M25) | `chapters/methods.md` |
+| C13 | the scheme and its paragraph agree; the scheme of a process is a flowchart (M25, M54) | `chapters/methods.md`, `common.md` section 7 |
 | C14 | figure axes and units: a unit on every axis and colour bar, a unit that keeps the numbers short, a power of ten as ×10ⁿ and never the notation of a plotting program (R5, R6, R7) | `common.md` section 7, `chapters/results.md` |
 | C15 | each known formula, notation and method cited at its first use (R8) | `common.md`, `chapters/methods.md`, `whole-paper.md` |
 

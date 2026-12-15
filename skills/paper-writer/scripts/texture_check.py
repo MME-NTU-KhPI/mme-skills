@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Measure the texture of a paper text: how much of it is figures, tables and displayed formulas, and how much is
-prose (the rule "less text, more figures, formulas and tables", 2026-11-28; common.md, section 2, "Texture").
+prose (the rule "less text, more figures, formulas and tables", M47, 2026-11-28; common.md, section 2, "Texture").
 
 Usage: python3 -I texture_check.py FILE [FILE ...]   (.tex chapter files; a .md file counts images, tables and $$)
 

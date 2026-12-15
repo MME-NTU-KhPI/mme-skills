@@ -67,9 +67,9 @@ A short example of the form:
 Each answer must be yes. The first four are the mentor's own comments on a plan.
 
 1. **From big to small (M50).** The method chapter presents the final model first: its scheme, its architecture, its training and its settings. The results give the effect of each component in one table, against the alternative that the study tried.
-2. **Only the final result (M48).** One kind of content has one section: the creation of the data is one section with one table of the data sets. No section tells the history of the study or a variant that entered no result.
+2. **Only the final result (M48).** One kind of content has one section: the creation of the data is one section with one table of the data sets, one or two example samples and the statistics (M53). No section tells the history of the study or a variant that entered no result.
 3. **Few chapters (M49).** The results of one model stand in one chapter, and the application of the model is a section of that chapter.
-4. **Texture (M47).** Each subsection of the methods and of the results has at least one equation, figure or table as a nested bullet. Settings stand in a table, a procedure in a scheme or in numbered steps, and a compared quantity in a display.
+4. **Texture (M47).** Each subsection of the methods and of the results has at least one equation, figure or table as a nested bullet. Settings stand in a table, a procedure in a scheme or in numbered steps, and a compared quantity in a display. The part on the training opens with the whole objective as one display (M52). The data section has a figure of example samples with their fields (M53). Each result that the aim or a task promises has a figure of its own, beside the figure of its agreement with a reference (M56).
 5. **The names.** Every heading can stand in the paper as it is, and the names follow the papers of the venue or the template.
 6. **The tasks.** The aim, the tasks and the novelty have their place. Each task has a section of the results that answers it (`chapters/problem-statement.md`, `chapters/conclusions.md`). The Introduction names the practical use of the result and its field of application (R1).
 7. **The order.** A section needs only what the sections before it define (`common.md`, section 4).

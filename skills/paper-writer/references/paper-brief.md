@@ -48,6 +48,7 @@ The scientific novelty of this work lies in ...
 ## Figures and tables
 | number | what it shows | data set (set, material, count) | file | cited first in |
 <each subsection of the methods and of the results has at least one figure, table or display here, or the reason why none can carry its content (M47)>
+<the data set has a figure of one or two samples with their fields, and its statistics (M53); each result that the aim or a task promises has a figure of its own (M56); a picture that the user makes by hand, such as a screenshot of a program, is marked "by hand">
 
 ## The final model and its components
 <the final model in one line: its scheme, its network, its loss, its data; the methods present this model first and the Results show it (M50)>
