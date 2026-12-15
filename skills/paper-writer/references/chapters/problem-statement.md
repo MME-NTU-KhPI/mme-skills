@@ -30,6 +30,7 @@ Possible subsections (the template): Physical setting (for example: the elastic 
 - A reference model in a task is named by what it is, never "without training" (M33).
 - Every material or data set that the study trained on is reported in the Results with the same metrics; when the paper leaves one out, this chapter says so with the reason (M4).
 - A scope statement says what follows from it for the reader (M15): when the discrete solution is the reference, the paper gives its discretization error with its number, here or in the methods.
+- The aim and the scope follow the practical use that the Introduction gives (R1), and the scope names the objects, materials or shapes that the results cover (R2).
 
 ## 5. What the reviewer checks
 

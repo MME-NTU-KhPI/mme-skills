@@ -43,7 +43,7 @@ Possible subsections (the template): the accuracy of the reference models; linea
 
 ## 5. What the reviewer checks
 
-- **A4. Fair comparisons.** Each result has a reference value or a baseline, and the text says why the comparison is fair.
+- **A4. Fair comparisons.** Each result has a reference value or a baseline, and the text says why the comparison is fair. A comparison of the time of a learned model with the solver that made its data counts the full cost (R3; `chapters/methods.md`).
 - **A9. Every trained material or data set is reported** (M4), with the same metrics.
 - **A12. The final model and its components** (M50). The chapter opens with the final model against its references. The component study is one table with a row for each component (the choice, the alternative, the metric of each, the difference in percent, the data set). List every result outside this table that shows another model than the final one, every component of the methods without a row, and every row whose two values come from different data sets or networks without a note.
 - **B1**, for the Results (M49): the application of the model is a section of this chapter, not a chapter of its own.
@@ -51,6 +51,7 @@ Possible subsections (the template): the accuracy of the reference models; linea
 - **A8**, for the Results: where the model is compared with one setting of a reference, the first such sentence says why that setting (M40).
 - **B7.** After its sentence of purpose, each comparison leads into its figure or table by number ("Figure N presents ..."), gives each value with its unit and a reference value, adds one sentence on its meaning, compares by relative differences in percent and leaves table values in the table. Count the numbers in each paragraph: more than about six is a finding (M31).
 - **C8. Captions, columns and blocks** (M4, M41, M42, M43), with the rules of `common.md`, section 7.
+- **C14. Figure axes and units** (R5, R6, R7), with the rules of `common.md`, section 7.
 - **B20, B21**, for the Results (M47, M48): no sentence repeats its table or figure; a set of values in prose that a table can hold is a finding; `common.md`, section 11, holds the checks.
 - **C10**, for the tables: a table of compared values cites the display of the value in its header and, where a row stands for a formula, in the row (M37).
 - **The information.** Every number of the text and of the tables is in the facts ledger with the same value, unit and data set (C4, C6); every percentage is recomputed from the two values it compares; every sentence of meaning follows from its numbers (C7). Spot-check the values that carry a claim at their sources and say which were checked.

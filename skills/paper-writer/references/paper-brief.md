@@ -39,6 +39,7 @@ The scientific novelty of this work lies in ...
 
 ## Notation
 | symbol (as typeset) | meaning | unit | first defined in |
+<every symbol of every chapter and of the supplement, filled before any writer runs. One letter has one meaning in the whole paper, also as a subscript and as an index (C3, a rule of the user of 2026-12-14): where two fields of the paper use one letter, the field of the venue keeps it and the other field takes its next standard letter, settled here. A writer proposes a new symbol in its return and does not choose the letter. After a rename by script, run `scripts/symbol_check.py` again>
 
 ## Displays
 | number | what the display defines | chapter | cited in |
@@ -55,7 +56,7 @@ The scientific novelty of this work lies in ...
 
 ## Facts ledger
 | fact or number | value with its unit | data set and condition | source (file and line, or study card) | used in |
-<every number that may appear in the paper; a number that is not here does not go into the paper>
+<every number that may appear in the paper; a number that is not here does not go into the paper. The number of decimals of each quantity is fixed here, the same for quantities of one physical nature and one order (R4)>
 
 ## Reasons
 | choice | the reason | source |

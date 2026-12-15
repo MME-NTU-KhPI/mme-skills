@@ -26,6 +26,7 @@ The template's three subsections, in this order:
 - **An interpretation is a claim and needs its ground**: a result of this paper, a property of the problem or a cited work. An explanation that the data cannot separate from another one is written as one of two possible causes (C7).
 - No new result, no new method and no new data set appears here.
 - The uses come from the research record or the cited studies of the authors, not from a guess about who might use the model.
+- The limits say how far each result extends beyond the tested objects, materials and shapes, with the reason; the Conclusions summarize this (R2).
 
 ## 5. What the reviewer checks
 

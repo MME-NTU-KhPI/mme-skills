@@ -24,10 +24,12 @@ Needs: the tasks, word for word, from the paper brief; the finished Results and 
 - Every number is the number of the Results, with its unit, its data set and its condition.
 - The names are those of the body: the solver by its one name and type (M32; the mentor wrote "??? FFT?" at "the energy of the finite-element model" in a conclusion), a reference model by what it is, never "without training" (M33).
 - A negative result that answers a task stays, in plain words; a task that the study could not answer is said to be open.
+- **How far each result extends** (R2, 2026-12-14). Each main result says to which other objects, materials, shapes or architectures it transfers, with the reason, and to which it does not or is not tested. Each key number says whether it is expected to hold under other conditions or holds for the tested conditions only. The reason comes from the Results or the Discussion, so nothing new enters here.
 
 ## 5. What the reviewer checks
 
 - **A2.** The Conclusions answer each task, in order. Make the table: task, the paragraph that answers it, the result it rests on. A task without an answer, or an answer without a task, is a finding.
+- **A14.** Each main result says how far it extends, and each key number whether it holds beyond the tested conditions (R2).
 - **B9.** Prose in task order: the setup restated, the key numbers, the conditions of validity, one limit, one sentence of future work.
 - **C5. Nothing new.** No parameter or result appears here for the first time: search each number and each name of the chapter in the earlier chapters.
 - **The information.** Each number equals the Results and the facts ledger, with the same unit, data set and condition (C4); each claim is as strong as the result behind it and no stronger (C7).

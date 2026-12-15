@@ -71,10 +71,11 @@ Each answer must be yes. The first four are the mentor's own comments on a plan.
 3. **Few chapters (M49).** The results of one model stand in one chapter, and the application of the model is a section of that chapter.
 4. **Texture (M47).** Each subsection of the methods and of the results has at least one equation, figure or table as a nested bullet. Settings stand in a table, a procedure in a scheme or in numbered steps, and a compared quantity in a display.
 5. **The names.** Every heading can stand in the paper as it is, and the names follow the papers of the venue or the template.
-6. **The tasks.** The aim, the tasks and the novelty have their place. Each task has a section of the results that answers it (`chapters/problem-statement.md`, `chapters/conclusions.md`).
+6. **The tasks.** The aim, the tasks and the novelty have their place. Each task has a section of the results that answers it (`chapters/problem-statement.md`, `chapters/conclusions.md`). The Introduction names the practical use of the result and its field of application (R1).
 7. **The order.** A section needs only what the sections before it define (`common.md`, section 4).
 8. **The items exist.** Each item marked "draft" or "rendered" exists under that number or in that file. Each item marked "new" has its data in the record of the study. No figure is rendered for a plan without the user's word.
 9. **The size.** The sections fit the size that the user gave. A paper that is too long loses sections in the plan, not sentences in the text.
+10. **The letters.** Where the paper joins two fields, the plan lists the letters that both fields use and gives each to one meaning (C3, a rule of the user of 2026-12-14).
 
 Report to the user each check that fails and that you cannot repair without a decision.
 

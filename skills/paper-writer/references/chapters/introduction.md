@@ -23,6 +23,7 @@ The template names the usual themes, here for a paper on a neural surrogate of p
 ## 4. The rules of this chapter
 
 - **The predicted quantity is explained with its use before the aim** (M23, 2026-11-08). The Introduction says what the model predicts and why that quantity serves the application (for a linear problem: every load is a combination of six unit strains, so six fields per microstructure give the stress under every load). The short name of the quantity ("the six unit-strain stress fields") appears only after this explanation. Say that the fields are the stress per unit strain, so that their sum weighted by strain components is a stress and not an energy (M44). The mentor wrote "I do not understand how six unit strains as a basis help us further" under a draft that named the quantity without the use.
+- **The practical use** (R1, 2026-12-14). The Introduction says why the problem matters in practice: the objects or the users that the result serves and the field of application of the results, each with a source where one exists, and why the chosen method suits that use. When the paper offers speed as a benefit, it says where the time of a result matters (who waits for it, and how often it is needed); without that sentence, speed is not a benefit of the paper.
 - If the Introduction presents a tool chain (a generator, a commercial solver), the data block of the methods says which of these programs made the data of this paper and which did not (M2). Do not write here that a program made the data unless the paper brief says so.
 - The model papers P37 and VIB state the aim inside the Introduction and have no task list. The user's papers follow the template and keep the full Problem statement, so the Introduction ends on what this work does, not on the tasks.
 - The first citations are by bracket number only (M6); each carries a claim.
@@ -31,6 +32,7 @@ The template names the usual themes, here for a paper on a neural surrogate of p
 
 - **B4.** The chapter moves from the importance of the object to "However," the gap, "Therefore, there is a clear need for ...", and what this work does.
 - **A10.** The predicted quantity is explained with its use before the aim names it (M23). Fix: one or two sentences that tie the quantity to the use, and the short name only after them.
+- **A13.** The practical use of the result, its field of application and the fit of the method to that use stand in the Introduction (R1). A claim of speed with no sentence on where the time matters is a finding.
 - The gap is one sentence, specific, and the same gap that the review argues and the tasks answer (the paper brief holds the aim and the tasks).
 - Each fact about the application is at its source (the cited paper, the study record); list every one that was not checked.
 - The common checks of `common.md`, section 11.

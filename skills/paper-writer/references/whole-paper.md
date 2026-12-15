@@ -11,12 +11,12 @@ The whole paper in its reading order (the built PDF as text, or the chapter file
 **1. Mismatches.**
 - Numbers (C4): each number of the abstract and of the Conclusions is found in the Results with the same value, unit, data set and condition; a number that stands in two places is the same in both; no quantity has two units; the text agrees with the tables and the figures. Make the list of every number that appears in more than one chapter, with its places.
 - Names (C9): each thing has the one name of the glossary in the title, the abstract, the body, the captions and the tables; the words of the title are the words of the body; the solver has one name and one type everywhere (M32); the reference models and the draws are named as `common.md`, section 5, says (M33).
-- Symbols (C3): one meaning and one unit for each symbol in the whole paper, as the notation table gives it; none defined twice in two ways.
+- Symbols (C3): one meaning and one unit for each symbol in the whole paper, as the notation table gives it; none defined twice in two ways. Run `python3 -I <skill>/scripts/symbol_check.py` on all chapter and supplement files and read the line of each letter with more than one form: a letter with two meanings, also as a subscript or an index, is a finding (a rule of the user, 2026-12-14).
 - Tasks, results, conclusions (A2): each task of the Problem statement is answered by a result and by a paragraph of the Conclusions, in the same order; each result belongs to a task; the gap of the Introduction, the open question of the review, the tasks and the novelty describe one and the same thing.
 - Methods and results: every method, model, data set and metric that the Results use is defined in the methods, and each compared quantity has its numbered display (M37); every block that the methods describe is used; every material or data set that the study trained on is reported or named as left out (M4).
-- Forms kept once: one form of "%" (with or without a space), one form of equation citation ("(5)" or "Equation (5)"), one figure label form and one precision for a quantity, as the paper brief fixes them.
+- Forms kept once: one form of "%" (with or without a space), one form of equation citation ("(5)" or "Equation (5)"), one figure label form and one precision for a quantity, as the paper brief fixes them. Quantities of one physical nature and one order have one number of decimals (R4). Every axis and colour bar has its unit, and no figure shows the offset text or the E notation of a plotting program (C14; R5, R6, R7).
 - Numbering and cross-references (C1): figures, tables and equations are numbered without gaps; each is cited before it appears, in numeric order; every "Table N", "Figure N", "(n)" and section reference points to the right item.
-- Citations (C2): each citation points to the entry that its sentence describes; each entry is cited; the numbering follows the first citation; an entry that looks filled in from memory (no DOI, a wrong year or volume) is listed for a check at its source.
+- Citations (C2): each citation points to the entry that its sentence describes; each entry is cited; the numbering follows the first citation; an entry that looks filled in from memory (no DOI, a wrong year or volume) is listed for a check at its source. Each known formula, notation and method is cited at its first use (C15; R8).
 
 **2. Repetitions.**
 - A fact, a number or a sentence that stands in two chapters, beyond the restatements that the form asks for (the abstract and the Conclusions repeat the key numbers; the Conclusions restate the setup in a clause). Give both places and say which one keeps it.
@@ -35,11 +35,13 @@ The register over the whole paper (M45; `common.md`, section 5, "Register"): run
 One idea runs through the paper (`common.md`, section 2). Say in two sentences what the paper claims and whether each chapter serves that claim. A chapter or a subsection that serves no task is a finding; so is a claim of the abstract that the body weakens.
 The order of size (M50; A12): the methods present the final model first, as a whole, and the alternatives stand only in the component table of the Results. Every figure and table of the Results shows the final model, or names the variant that it shows. A chapter that builds the model from its pieces in the order of the study is a finding, and so is a result of an earlier variant that reads as the result of the paper. The application of the model is a section of the Results (M49; B1).
 The texture (M47, M48; B20, B21): run `python3 -I <skill>/scripts/texture_check.py` on all chapter files and give its table, one line for each chapter. Name the subsections that hold prose alone and the item (a table, a scheme, a display) that could carry their content. List the passages that repeat a table or a figure, tell the history of the study, or describe a variant, a tool or a data set that no result uses.
+The use and the extent (A13, A14; R1, R2): the Introduction gives the practical use of the result and why the method suits it, and the Conclusions say how far each result extends. A claim of speed or cost without the full cost of the learned model is a finding (R3).
 
 **6. The end matter and the references** (D1 to D3).
 - D1. The venue's mandatory blocks exist or are marked placeholders.
 - D2. The acknowledgment, the funding line, the AI-use statement, the author contributions and the data statement contain only facts from the user; every placeholder `[XX: ...]` is listed.
 - D3. One reference format and one figure label form in the whole paper, both those of the venue.
+- D4. Count the entries of the reference list with at least one author of the paper, and give their share with the list (R9).
 - The defects of the model papers (`common.md`, section 10) are checked one by one.
 
 ## What to return

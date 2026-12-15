@@ -9,7 +9,7 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | A1 | a reason for every choice in the methods | `chapters/methods.md` |
 | A2 | aim, tasks and novelty in their forms; the Conclusions answer each task in order | `chapters/problem-statement.md`, `chapters/conclusions.md`, `whole-paper.md` |
 | A3 | assumptions and scope stand before the methods | `chapters/problem-statement.md` |
-| A4 | fair comparisons: a reference value or a baseline, and why it is fair | `chapters/results.md` |
+| A4 | fair comparisons: a reference value or a baseline, and why it is fair; a time or cost comparison of a learned model counts its data, its training and its retraining (R3) | `chapters/results.md`, `chapters/methods.md` |
 | A5 | enough to repeat the work | `chapters/methods.md` |
 | A6 | the literature review argues; a contrast sentence after each group (M1) | `chapters/literature-review.md` |
 | A7 | the data story, once and in order (M2, M11, M15) | `chapters/methods.md` |
@@ -18,6 +18,8 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | A10 | the predicted quantity is explained with its use before the aim (M23) | `chapters/introduction.md` |
 | A11 | a comparison states its purpose first (M39) | `chapters/results.md` |
 | A12 | the final model first, as a whole; the effect of each component in one table against its alternative; the results show the final model (M50) | `chapters/methods.md`, `chapters/results.md`, `whole-paper.md` |
+| A13 | the practical use: the objects or users of the result, the field of application, why the method suits that use, and where the time matters if the paper offers speed (R1) | `chapters/introduction.md`, `whole-paper.md` |
+| A14 | how far each result extends: the other objects, materials, shapes or architectures, and the numbers that hold for the tested conditions only (R2) | `chapters/conclusions.md`, `whole-paper.md` |
 
 ## C. Evidence and consistency
 
@@ -25,8 +27,8 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 |---|---|---|
 | C1 | numbering and cross-references | `common.md` inside a chapter; `whole-paper.md` across the paper |
 | C2 | citations point to the right entries; each entry is cited and real | `chapters/literature-review.md`, `whole-paper.md` |
-| C3 | each symbol defined once, with one meaning and one unit | `common.md`, `whole-paper.md` |
-| C4 | numbers agree everywhere | `common.md` inside a chapter; `whole-paper.md` across the paper |
+| C3 | each symbol defined once, with one meaning and one unit; one letter, one meaning in the whole paper, also as a subscript or an index (a rule of the user, 2026-12-14; `scripts/symbol_check.py`) | `common.md`, `whole-paper.md`, `paper-brief.md` |
+| C4 | numbers agree everywhere; one number of decimals for one kind of quantity (R4) | `common.md` inside a chapter; `whole-paper.md` across the paper |
 | C5 | nothing new in the Conclusions | `chapters/conclusions.md` |
 | C6 | every number from a named source | `common.md` |
 | C7 | claims match the evidence | `common.md` |
@@ -36,6 +38,8 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | C11 | conventions once, with what follows from them (M12, M15) | `chapters/methods.md` |
 | C12 | vectors and components in a display; limits over and under; a stress weighted by strains (M24, M28, M44) | `chapters/methods.md` |
 | C13 | the scheme and its paragraph agree (M25) | `chapters/methods.md` |
+| C14 | figure axes and units: a unit on every axis and colour bar, a unit that keeps the numbers short, a power of ten as ×10ⁿ and never the notation of a plotting program (R5, R6, R7) | `common.md` section 7, `chapters/results.md` |
+| C15 | each known formula, notation and method cited at its first use (R8) | `common.md`, `chapters/methods.md`, `whole-paper.md` |
 
 ## B. Reads like the model papers
 
@@ -70,6 +74,7 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | D1 | the venue's mandatory blocks exist or are marked placeholders | `whole-paper.md` |
 | D2 | the end statements hold only facts from the user | `whole-paper.md` |
 | D3 | one reference format and one figure label form, those of the venue | `whole-paper.md` |
+| D4 | the share of self-citations is counted and given to the user; each self-citation carries a fact that the paper uses (R9) | `whole-paper.md`, `chapters/literature-review.md` |
 
 ## The merged report
 

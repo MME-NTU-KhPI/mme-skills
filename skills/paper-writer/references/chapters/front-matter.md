@@ -32,6 +32,7 @@ Needs, from the paper brief: the venue with its abstract limit and keyword form;
 - Every number of the abstract stands in the body with the same value, unit, data set and condition; the abstract adds no result and no claim that the body lacks.
 - The words of the title are the words of the body: the LNCS paper has "Adaptive" in its title and "smart" in its body, which a reviewer marks.
 - No "novel", no booster, no "we" (`common.md`, section 5).
+- A claim of speed in the abstract rests on the full cost of the learned model (R3), or the abstract makes no claim of speed.
 
 ## 5. What the reviewer checks
 

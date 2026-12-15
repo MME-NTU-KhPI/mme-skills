@@ -2,6 +2,8 @@
 
 What a mentor asked for on drafts, with the date, in general form. In this skill, the mentor is the senior reader of a draft: a supervisor, a senior co-author or an internal reviewer. The 50 comments come from the reading of several drafts in 2026. The chapter briefs and `common.md` show what the model papers do; this file shows what a mentor demands of a draft, and a comment outranks the pattern of the model papers (`common.md`, section 1). Cite a comment by its ID and date when a draft, a fix or a review rests on it: "the mentor asked for this on 2026-11-06 (M10)". A remark that applies to one paper only stays out of this file; the plan of that paper holds it.
 
+The comments of the referees of a journal on a submitted paper stand in `referee-comments.md` (R1 to R9).
+
 How to add a round: a dated heading with the paper in one line; one entry per comment with the next free ID; the comment as reported (translated where needed); then "Rule:" in general form, valid for any paper; then "Where:" the files of the skill that carry it (a chapter brief, `common.md` or `whole-paper.md`). Then change those files, cite the ID there, and add the ID to its row in the table below and to its code in `review-checklist.md`.
 
 ## Where each comment lives now (since 2026-11-09)

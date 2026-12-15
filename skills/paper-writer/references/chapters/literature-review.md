@@ -38,6 +38,7 @@ The example has four groups (family A, family B, the works [6] and [7], the work
 - **Each criticism of prior work is specific**: "important parameters such as the number of finite elements, finite element type, discretization method ... are not reported" (HAIT p. 2). The same demand applies to the user's own methods section.
 - **Shorter rather than longer.** 300 to 600 words in a workshop paper or a Ukrainian journal, up to about 1,000 in an MDPI paper, unless the paper brief gives a size. Depth is the number of "was not" statements that the open question rests on, not the number of citations.
 - Nothing is used before it is said here as in every chapter (`common.md`, section 4): the review does not use a symbol or a name that the paper defines later.
+- The authors' own works are cited where they carry a fact that the paper uses, like any other work (`common.md`, section 8). A referee marked a self-citation share of 20.69 % as a shortcoming (R9).
 
 ## 5. What the reviewer checks
 

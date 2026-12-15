@@ -54,6 +54,8 @@ A reference model or baseline gets its own sentence at its first mention, before
 - A paragraph that describes one block of the pipeline (an input, a layer) says what it is, where it comes from and its size, in about 100 words (M31).
 - A method name gets one plain sentence at its first mention; a jargon name that the reader does not know is replaced by what the method does, with the jargon name once in parentheses (M21). A solver is named by its type wherever two could be confused, and the paper's solver carries one name (M22, M32). Implementation jargon is explained or left out (M16).
 - The scheme figure and the paragraph that describes it name the same blocks and arrows (M25).
+- **Cite each known formula** (R8, 2026-12-14). A notation, a constitutive law, a metric or an approach that the authors did not derive carries a citation at its first use, also when it is textbook knowledge. A formula that the authors derived says so in its sentence.
+- **The cost of a learned model** (R3, 2026-12-14). Where the paper compares the time of a learned model with the solver that made its training data, the evaluation defines the full cost: the generation of the data, the training and the prediction. It says which change of the task (a new material, shape, size or load) needs new data and new training, after how many uses the learned model costs less than the solver, and which other sources of training data exist, or that the solver is the only one.
 
 ## 5. What the reviewer checks
 
@@ -63,6 +65,7 @@ A reference model or baseline gets its own sentence at its first mention, before
 - **A7. The data story** (M2, M11, M15). One place says which program made the samples, which solver computed the ground truth (element, tolerance, precision), what every other program produced or only checked (count, quantity, result) and what it did not do; one name for a tool everywhere; every trained material and data set named (M4); the discretization error of the ground truth with its number when the discrete solution is the reference.
 - **A8. Reference models and baselines** (M10, M33). Each is defined in its own sentence at its first mention: what it is, what it reads, why the comparison is fair. None first appears in a side clause. None is "untrained" or "without training".
 - **C10. Equations** (M3, M13, M14, M37, M38). Each display is introduced by what it is and why it is needed; derived from its principle, not dropped; one relation per display; the "where" clause only defines, with no fact and no fragment. Every loss, metric or scale that the results compare is a numbered display (M37). A procedure with several rules and thresholds is a list of numbered steps or a scheme (M38).
+- **C15.** Each known formula, notation and method is cited at its first use (R8).
 - **C11. Conventions** (M12, M15). The coordinate system, the notation and the units are stated once where they first apply; a convention or a scope statement says what follows from it for the reader.
 - **C12. Vectors and components in a display** (M24, M28, M44). Fix: components, or a definition of each symbol's kind; the limits over and under the operator; the localization tensor named and the index convention stated once.
 - **C13. The scheme and its paragraph agree** (M25). Fix: the figure (with the user's word) or the caption and the paragraph.

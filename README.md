@@ -9,7 +9,7 @@ A skill is a folder with a `SKILL.md` file in it: instructions Claude loads when
 | Skill | Use |
 |---|---|
 | `humanizer` | Rewrites AI-sounding text so it reads naturally. |
-| `paper-writer` | Plans, drafts, revises and reviews scientific papers in plain academic English: a chapter template, a writer and a reviewer for each chapter, and 50 comments of a mentor on drafts as rules. A structure plan that the user approves comes before any draft. |
+| `paper-writer` | Plans, drafts, revises and reviews scientific papers in plain academic English: a chapter template, a writer and a reviewer for each chapter, 50 comments of a mentor on drafts and 9 comments of journal referees as rules. A structure plan that the user approves comes before any draft. |
 
 `paper-writer` works as a team of 17 roles: a writer and a reviewer for each of the eight chapter roles, and one reviewer of the whole paper. Each role is a short file in the folder `roles/` of the skill, so the skill folder is complete by itself and installs no agent. In Claude Code the skill starts the built-in general agent for each role. In a session that cannot start an agent, the session plays each role in turn.
 
@@ -94,6 +94,7 @@ The skill writes no draft before you approve the structure plan of the paper. Sa
 | Apply a report | "Fix A1 and C4." | The writers apply the named findings. | The changed files. |
 | Check the language and the texture | "Run the register check and the texture check on the chapters." | Two scripts measure the language level (B2) and the share of prose against figures, tables and formulas. | Two short tables of numbers. |
 | Add a comment of the mentor | "My mentor said: ... Add it to the skill." | The comment gets the next ID and goes into the rules of each chapter it touches. | The changed rule files. |
+| Add the comments of referees | "Here are the referee reports. Add them to the skill." | Each comment gets the next ID (R1, R2, ...) and goes into the rules of each chapter it touches. | The changed rule files. |
 
 ### What the skill never does
 
