@@ -28,12 +28,12 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | code | the check | owner |
 |---|---|---|
 | C1 | numbering and cross-references | `common.md` inside a chapter; `whole-paper.md` across the paper |
-| C2 | citations point to the right entries; each entry is cited and real | `chapters/literature-review.md`, `whole-paper.md` |
+| C2 | citations point to the right entries; each entry is cited and real; each cited work has its source card (`scripts/cite_check.py`) | `chapters/literature-review.md`, `whole-paper.md` |
 | C3 | each symbol defined once, with one meaning and one unit; one letter, one meaning in the whole paper, also as a subscript or an index (a rule of the user, 2026-12-14; `scripts/symbol_check.py`) | `common.md`, `whole-paper.md`, `paper-brief.md` |
 | C4 | numbers agree everywhere; one number of decimals for one kind of quantity (R4) | `common.md` inside a chapter; `whole-paper.md` across the paper |
 | C5 | nothing new in the Conclusions | `chapters/conclusions.md` |
-| C6 | every number from a named source | `common.md` |
-| C7 | claims match the evidence | `common.md` |
+| C6 | every number from a named source (`scripts/number_trace.py`) | `common.md` |
+| C7 | claims match the evidence; a statement about a cited work matches its card | `common.md` |
 | C8 | captions, columns and blocks; a load case with its physical name beside its symbol (M4, M41, M42, M43, M55) | `common.md` section 7, `chapters/results.md` |
 | C9 | one term for one thing | `common.md`, `whole-paper.md` |
 | C10 | equations: introduced, derived, one relation per display, a "where" clause that only defines; compared quantities as numbered displays; procedures as steps; a theory with its purpose, whole or cut to what is used; the objective first, as one formula (M3, M13, M14, M37, M38, M51, M52) | `chapters/methods.md` |

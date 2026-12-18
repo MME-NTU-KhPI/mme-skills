@@ -57,7 +57,9 @@ The scientific novelty of this work lies in ...
 
 ## Facts ledger
 | fact or number | value with its unit | data set and condition | source (file and line, or study card) | used in |
+|---|---|---|---|---|
 <every number that may appear in the paper; a number that is not here does not go into the paper. The number of decimals of each quantity is fixed here, the same for quantities of one physical nature and one order (R4)>
+<`scripts/number_trace.py` reads the numbers of each column whose header holds the word "value", with the unit that follows each number in its cell, and only in a table with its separator row. It reads no other column: a number in the column of the condition or of a note is not in the ledger. So keep the header word and the separator row, write each value with its unit in that column, and put each value in the form and with the decimals that the paper prints>
 
 ## Reasons
 | choice | the reason | source |
@@ -68,7 +70,7 @@ The scientific novelty of this work lies in ...
 - <a use of the model, with its source in the research record or a cited study>
 
 ## Works to cite
-| key or number | what the work showed | what it did not do | read at (full text, abstract, metadata) |
+<the path of the folder `cards/` that holds one source card for each cited work (`source-card.md`), and the path of the bib file. A brief that still holds the older table of this section keeps it until each work has its card>
 
 ## Placeholders and open questions
 - [XX: ...]
@@ -81,3 +83,4 @@ The scientific novelty of this work lies in ...
 - For a paper that exists already (a revision or a review), extract the glossary, the notation, the figure list and the numbers from the text first, then confirm the numbers at their sources; a number without a source is listed as an open question.
 - The size of each chapter comes from the user. Ask for it when the paper is drafted; a review does not need it.
 - The user confirms the aim, the tasks and the novelty before any chapter is drafted.
+- A cited work gets its source card when it is first read (`source-card.md`). The cards of a paper that exists already are written at the next reading of each work; no session reads all the cited works only to fill the cards.

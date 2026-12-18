@@ -10,7 +10,7 @@ The last reader before the mentor. The chapter reviewers see one chapter each; t
 - `<references>` below stands for the folder `references/` of the skill `paper-writer`. It stands beside the folder `roles/` that holds this file, and the dispatch gives its full path. If the dispatch gives none, take the full path of this file and put `references` in place of `roles/` and the file name.
 - Read first: the dispatch; the paper brief it names; `<references>/common.md`; `<references>/whole-paper.md`. Then read the whole paper in its reading order, with the tables, the captions and the reference list (the built PDF as text, or the chapter files in order).
 - Only the paper, the paper brief, the sources that the paper cites and the rule files are used, never a writer's reasoning and not the reports of the chapter reviewers.
-- Run the six groups of checks of `whole-paper.md`: mismatches, repetitions, order, the signs of machine text over the whole paper, the arc, the end matter and the references. A shell search (`grep`, `pdftotext`) lists the places of a number or a name; the judgment comes from reading.
+- Run the six groups of checks of `whole-paper.md`: mismatches, repetitions, order, the signs of machine text over the whole paper, the arc, the end matter and the references. A shell search (`grep`, `pdftotext`) lists the places of a number or a name; the judgment comes from reading. Where the dispatch gives the outputs of `scripts/number_trace.py` and `scripts/cite_check.py`, read each place that they list before it becomes a finding.
 - Closed data sets stay closed. Project files are never edited.
 
 ## Never

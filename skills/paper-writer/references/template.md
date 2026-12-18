@@ -104,7 +104,7 @@ The funding sentence names the funder and the research project with its registra
 
 ## References
 
-Numbered in the order of first citation, in the format of the venue. Cite an earlier paper of the authors only where it supports a statement. The paper brief lists the works to cite ("Works to cite"); check each entry at its source before citing.
+Numbered in the order of first citation, in the format of the venue. Cite an earlier paper of the authors only where it supports a statement. Each work to cite has a source card in the folder that the paper brief names (`source-card.md`); check each entry at its source before citing.
 
 Venue blocks that a paper may need (from the model papers): a Declaration on Generative AI (CEUR), Author Contributions, Funding, Data Availability, Conflicts of Interest and Abbreviations (MDPI), a conflict statement and the authors' bios (HAIT), a disclosure of interests (Springer LNCS). Write each only from facts that the user gives; otherwise leave a marked placeholder.
 

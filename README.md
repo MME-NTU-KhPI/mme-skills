@@ -27,6 +27,7 @@ A skill is a folder with a `SKILL.md` file in it: instructions Claude loads when
 |   |-- plugin.json                # Plugin manifest
 |-- tools/
 |   |-- package_skills.py          # Checks each skill and writes dist/<skill>.zip
+|-- tests/                         # Tests of the check scripts (pytest)
 |-- skills/
     |-- humanizer/
     |   |-- SKILL.md
@@ -35,7 +36,7 @@ A skill is a folder with a `SKILL.md` file in it: instructions Claude loads when
         |-- SKILL.md               # The page of the dispatcher
         |-- roles/                 # The 17 roles, one file each
         |-- references/            # The rules, loaded on demand
-        |-- scripts/               # Three check scripts for a draft
+        |-- scripts/               # Six check scripts for a draft and for the author's edits
 ```
 
 ## Installation
@@ -68,7 +69,7 @@ With the plugin, skill names carry the plugin name, so `humanizer` is `/mme-skil
 
 ## Using `paper-writer`
 
-The skill loads by itself when a request is about a paper. To be sure, type `/mme-skills:paper-writer` first and then the request, or say "use the skill paper-writer". It works in four modes: plan, draft, revise and review.
+The skill loads by itself when a request is about a paper. To be sure, type `/mme-skills:paper-writer` first and then the request, or say "use the skill paper-writer". It works in five modes: plan, draft, revise, review and learn.
 
 ### Before a draft
 
@@ -76,7 +77,7 @@ Have these ready, because the skill asks for them:
 
 - the venue (a journal or a conference) and the size of each chapter;
 - the sources of the facts: result tables, notes, a study record;
-- the works to cite, as PDFs or records.
+- the works to cite, as PDFs or records. The skill writes one source card for each work when it first reads it: the claims that the paper uses, each with a short quote and its page.
 
 The skill writes no draft before you approve the structure plan of the paper. Say "I approve the plan" when the plan is right.
 
@@ -92,6 +93,8 @@ The skill writes no draft before you approve the structure plan of the paper. Sa
 | Review your draft | "Is this ready for my mentor?" or "Review chapter 5." | The reviewers of the chapters and the reviewer of the whole paper read it. Nothing is rewritten. | One report: each finding with its code (A1 to D4), its place and its fix. |
 | Review a finished paper | "Review this paper." with the PDF or the files. | The session first extracts a short brief from the paper, then starts the reviewers. | The same report. The numbers are checked only against each other inside the paper. |
 | Apply a report | "Fix A1 and C4." | The writers apply the named findings. | The changed files. |
+| Trace the numbers and the citations | "Trace the numbers and the citations of the draft." | One script finds each number of the text that the facts ledger of the brief does not hold. Another finds each citation without a source card and each quotation that no card holds. | Two lists of places to check. |
+| Learn from your edits | "Here is your text and my edited version. What should you learn?" | A script groups the edits that repeat. The session proposes each group as a rule, with two examples. Changed numbers are facts, not rules. | The proposed rules. Only your yes adds one. |
 | Check the language and the texture | "Run the register check and the texture check on the chapters." | Two scripts measure the language level (B2) and the share of prose against figures, tables and formulas. | Two short tables of numbers. |
 | Add a comment of the mentor | "My mentor said: ... Add it to the skill." | The comment gets the next ID and goes into the rules of each chapter it touches. | The changed rule files. |
 | Add the comments of referees | "Here are the referee reports. Add them to the skill." | Each comment gets the next ID (R1, R2, ...) and goes into the rules of each chapter it touches. | The changed rule files. |
