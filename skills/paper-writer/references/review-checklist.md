@@ -42,6 +42,8 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | C13 | the scheme and its paragraph agree; the scheme of a process is a flowchart (M25, M54) | `chapters/methods.md`, `common.md` section 7 |
 | C14 | figure axes and units: a unit on every axis and colour bar, a unit that keeps the numbers short, a power of ten as ×10ⁿ and never the notation of a plotting program (R5, R6, R7) | `common.md` section 7, `chapters/results.md` |
 | C15 | each known formula, notation and method cited at its first use (R8) | `common.md`, `chapters/methods.md`, `whole-paper.md` |
+| C16 | the figure explains itself: the numbered steps of a process, the labels, values and units inside the picture, a legend of the symbols, one colour for one quantity, readable text (a rule of the user, 2026-12-19) | `common.md` section 7, `chapters/methods.md`, `chapters/results.md` |
+| C17 | a specialized renderer before a custom script; a screenshot of the view, not of the window; one image for views that fit together; a guide for each picture made by hand (a rule of the user, 2026-12-18 and 2026-12-19) | `common.md` section 7, `paper-brief.md`, `chapters/methods.md`, `chapters/results.md` |
 
 ## B. Reads like the model papers
 
