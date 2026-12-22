@@ -59,7 +59,7 @@ The scientific novelty of this work lies in ...
 | fact or number | value with its unit | data set and condition | source (file and line, or study card) | used in |
 |---|---|---|---|---|
 <every number that may appear in the paper; a number that is not here does not go into the paper. The number of decimals of each quantity is fixed here, the same for quantities of one physical nature and one order (R4)>
-<`scripts/number_trace.py` reads the numbers of each column whose header holds the word "value", with the unit that follows each number in its cell, and only in a table with its separator row. It reads no other column: a number in the column of the condition or of a note is not in the ledger. So keep the header word and the separator row, write each value with its unit in that column, and put each value in the form and with the decimals that the paper prints>
+<`scripts/number_trace.py` reads the numbers of each column whose header holds the word "value", with the unit that follows each number in its cell, and only in a table with its separator row. It reads no other column: a number in the column of the condition or of a note is not in the ledger. So keep the header word and the separator row, write each value with its unit in that column, and put each value in the form and with the decimals that the paper prints. A setting stands in the value column in words; its command, option or commit stands in the column of the source, because writers copy the value column into the text (B22)>
 
 ## Reasons
 | choice | the reason | source |

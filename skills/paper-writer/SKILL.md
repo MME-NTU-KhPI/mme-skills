@@ -11,7 +11,7 @@ description: >-
   MDPI or Visnyk, or asks whether a draft is ready to show. Use it even if the user only pastes a section and
   says "improve this".
 metadata:
-  version: "0.11.0"
+  version: "0.12.0"
 ---
 
 # Paper writer

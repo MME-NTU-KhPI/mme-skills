@@ -70,6 +70,7 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | B19 | the level: grammar and general words inside B2 of the CEFR, the terms of the field exempt; clause subjects, cleft sentences, inversion, words above B2 (M46; `scripts/register_check.py`) | `common.md`; `whole-paper.md` for the whole paper |
 | B20 | texture: figures, formulas and tables carry what they can; no subsection of prose alone (M47; `scripts/texture_check.py`) | `common.md`; `chapters/methods.md`, `chapters/results.md`; `whole-paper.md` for the whole paper |
 | B21 | only the final result, no water: no sentence that repeats a table, no history, no unused variant or tool, one section for one kind of content (M48) | `common.md`; `chapters/methods.md`, `chapters/results.md`; `whole-paper.md` for the whole paper |
+| B22 | no code in the text: no command, option, flag, branch or commit ID in the body, a note, the data statement or the references; the setting in words, the command in the reference repository; a UML diagram stays (a rule of the user, 2026-12-22) | `common.md` sections 6 and 8, `chapters/methods.md`, `whole-paper.md`, `paper-brief.md` |
 
 ## D. Venue and end matter
 

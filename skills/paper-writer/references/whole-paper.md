@@ -37,9 +37,10 @@ The order of size (M50; A12): the methods present the final model first, as a wh
 The texture (M47, M48; B20, B21): run `python3 -I <skill>/scripts/texture_check.py` on all chapter files and give its table, one line for each chapter. Name the subsections that hold prose alone and the item (a table, a scheme, a display) that could carry their content. List the passages that repeat a table or a figure, tell the history of the study, or describe a variant, a tool or a data set that no result uses. Say whether the data section shows samples with their fields and statistics (M53; A7), and whether each result that the title, the aim or a task promises has a figure of its own (M56; A15).
 The use and the extent (A13, A14; R1, R2): the Introduction gives the practical use of the result and why the method suits it, and the Conclusions say how far each result extends. A claim of speed or cost without the full cost of the learned model is a finding (R3).
 
-**6. The end matter and the references** (D1 to D3).
+**6. The end matter and the references** (D1 to D4, B22).
 - D1. The venue's mandatory blocks exist or are marked placeholders.
 - D2. The acknowledgment, the funding line, the AI-use statement, the author contributions and the data statement contain only facts from the user; every placeholder `[XX: ...]` is listed.
+- B22. The data statement and the reference list hold no command, branch or commit (`common.md`, sections 6 and 8), and the data statement names the repository that gives the versions and the commands.
 - D3. One reference format and one figure label form in the whole paper, both those of the venue.
 - D4. Count the entries of the reference list with at least one author of the paper, and give their share with the list (R9).
 - The defects of the model papers (`common.md`, section 10) are checked one by one.
