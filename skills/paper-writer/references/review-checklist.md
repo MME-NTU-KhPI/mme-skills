@@ -65,7 +65,7 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | B13 | no log content, no unexplained jargon (M16, M39) | `common.md` |
 | B14 | terms: "the ground truth", the usual term of the field (M5, M8, M9) | `common.md` |
 | B15 | nothing used before it is said | `common.md` inside a chapter; `whole-paper.md` across the paper |
-| B16 | machine-text signs (M18, M19, M20, M26, M29, M30, M31, M34, M35, M36) | `common.md`; `whole-paper.md` for the patterns at length |
+| B16 | machine-text signs (M18, M19, M20, M26, M29, M30, M31, M34, M35, M36) and the sentence forms (a rule of the user, 2026-12-24) | `common.md`; `whole-paper.md` for the patterns at length |
 | B17 | method and solver names (M21, M22, M32) | `common.md` |
 | B18 | the register: plain academic, neither a blog nor a treatise; defining inserts, chains of "of", textbook theory, coined names (M45; `scripts/register_check.py`) | `common.md`; `whole-paper.md` for the whole paper |
 | B19 | the level: grammar and general words inside B2 of the CEFR, the terms of the field exempt; clause subjects, cleft sentences, inversion, words above B2 (M46; `scripts/register_check.py`) | `common.md`; `whole-paper.md` for the whole paper |
