@@ -54,7 +54,7 @@ Possible subsections (the template): the accuracy of the reference models; linea
 - **B7.** After its sentence of purpose, each comparison leads into its figure or table by number ("Figure N presents ..."), gives each value with its unit and a reference value, adds one sentence on its meaning, compares by relative differences in percent and leaves table values in the table. Count the numbers in each paragraph: more than about six is a finding (M31).
 - **C8. Captions, columns and blocks** (M4, M41, M42, M43), with the rules of `common.md`, section 7.
 - **C14. Figure axes and units** (R5, R6, R7), with the rules of `common.md`, section 7.
-- **C16, C17. The figure explains itself, and a specialized renderer draws it** (rules of the user, 2026-12-18 and 2026-12-19), with the rules of `common.md`, section 7.
+- **C16 to C18. The figure explains itself, a specialized renderer draws it, and its file, size and colours follow one form** (rules of the user, 2026-12-18 to 2026-12-24), with the rules of `common.md`, section 7.
 - **B20, B21**, for the Results (M47, M48): no sentence repeats its table or figure; a set of values in prose that a table can hold is a finding; `common.md`, section 11, holds the checks.
 - **C10**, for the tables: a table of compared values cites the display of the value in its header and, where a row stands for a formula, in the row (M37).
 - **The information.** Every number of the text and of the tables is in the facts ledger with the same value, unit and data set (C4, C6); every percentage is recomputed from the two values it compares; every sentence of meaning follows from its numbers (C7). Spot-check the values that carry a claim at their sources and say which were checked.

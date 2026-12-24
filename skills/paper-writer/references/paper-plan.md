@@ -62,6 +62,37 @@ A short example of the form:
       - **Equations (draft 8 to 10)**: the two terms and their sum.
     - **The procedure**: the schedule and the stop rule, as numbered steps.
 
+## The figures to expect
+
+A rule of the user of 2026-12-24: the plan names the kinds of images that the paper is expected to have, as far as its size allows. Go through the list with the user. With no page limit, plan every kind whose content the paper has. With a limit, plan group 1, then fill group 2 from the chapters that carry the contribution, and take group 3 last. Small schemes may share one figure as panels (a), (b).
+
+| group | kind of figure | chapter |
+|---|---|---|
+| 1, every paper | the workflow from the input to the final result, as a flowchart (M54) | methods |
+| 1 | one or two samples of the data with their fields (M53) | data |
+| 1 | the scheme of the final model or method as a whole (M50) | methods |
+| 1 | the main comparison: the metric of the paper against the reference | results |
+| 1 | the result itself, beside the reference and their difference (M56) | results |
+| 2, with room | the object with its loads or boundary conditions, and its mesh or grid | theory |
+| 2 | the method that makes the ground truth, as a flowchart | theory |
+| 2 | the program that makes the data, with the settings that the paper uses (M57) | data |
+| 2 | the statistics of the data (M53) | data |
+| 2 | the way from a raw sample to the input of the model, step by step | data |
+| 2 | the data set: how it is made, checked and split, as a flowchart | data |
+| 2 | one step or block of the model in detail, with its inputs and outputs | methods |
+| 2 | the network by its layers | methods |
+| 2 | the training: the parts of the loss, one run as a flowchart, the validation error against the training step | methods |
+| 2 | the use of the trained model on a new sample, as a flowchart | methods |
+| 2 | the field, or its error, after some steps of an iterative method and of the reference method, on one scale (M56) | results |
+| 2 | the error against the time or the cost | results |
+| 2 | the application: its steps, its result, and the agreement with the reference | results |
+| 3, where the software is a part of the work | UML diagrams: components, classes, sequence, activity | methods |
+
+- A kind without content in the study is left out. The list never asks for a new experiment.
+- One picture shows one thing once. A figure that only repeats another figure or a table is not planned.
+- A figure takes the place of the prose that describes the same thing (M47). It does not take over the settings of a table (`common.md`, section 7, C16).
+- When an expected kind has content and does not enter the plan, tell the user which one and why.
+
 ## The checks before the user sees it
 
 Each answer must be yes. The first four are the mentor's own comments on a plan.
@@ -69,7 +100,7 @@ Each answer must be yes. The first four are the mentor's own comments on a plan.
 1. **From big to small (M50).** The method chapter presents the final model first: its scheme, its architecture, its training and its settings. The results give the effect of each component in one table, against the alternative that the study tried.
 2. **Only the final result (M48).** One kind of content has one section: the creation of the data is one section with one table of the data sets, one or two example samples and the statistics (M53). No section tells the history of the study or a variant that entered no result.
 3. **Few chapters (M49).** The results of one model stand in one chapter, and the application of the model is a section of that chapter.
-4. **Texture (M47).** Each subsection of the methods and of the results has at least one equation, figure or table as a nested bullet. Settings stand in a table, a procedure in a scheme or in numbered steps, and a compared quantity in a display. The part on the training opens with the whole objective as one display (M52). The data section has a figure of example samples with their fields (M53). Each result that the aim or a task promises has a figure of its own, beside the figure of its agreement with a reference (M56).
+4. **Texture (M47).** Each subsection of the methods and of the results has at least one equation, figure or table as a nested bullet. Settings stand in a table, a procedure in a scheme or in numbered steps, and a compared quantity in a display. The part on the training opens with the whole objective as one display (M52). The data section has a figure of example samples with their fields (M53). Each result that the aim or a task promises has a figure of its own, beside the figure of its agreement with a reference (M56). The figures follow the list "The figures to expect" as far as the size allows.
 5. **The names.** Every heading can stand in the paper as it is, and the names follow the papers of the venue or the template.
 6. **The tasks.** The aim, the tasks and the novelty have their place. Each task has a section of the results that answers it (`chapters/problem-statement.md`, `chapters/conclusions.md`). The Introduction names the practical use of the result and its field of application (R1).
 7. **The order.** A section needs only what the sections before it define (`common.md`, section 4).

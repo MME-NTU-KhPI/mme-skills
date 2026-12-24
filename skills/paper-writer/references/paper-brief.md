@@ -48,7 +48,8 @@ The scientific novelty of this work lies in ...
 ## Figures and tables
 | number | what it shows | data set (set, material, count) | file | cited first in |
 <each subsection of the methods and of the results has at least one figure, table or display here, or the reason why none can carry its content (M47)>
-<the data set has a figure of one or two samples with their fields, and its statistics (M53); each result that the aim or a task promises has a figure of its own (M56); a picture that the user makes by hand, such as a screenshot of a program, is marked "by hand"; the file column names the program that draws each figure, and a custom script only with the reason why no specialized program can draw it (C17)>
+<the data set has a figure of one or two samples with their fields, and its statistics (M53); each result that the aim or a task promises has a figure of its own (M56); a picture that the user makes by hand, such as a screenshot of a program, is marked "by hand"; the file column names the program that draws each figure, and a custom script only with the reason why no specialized program can draw it (C17); the kinds of figures follow `paper-plan.md`, section "The figures to expect">
+<the colours, once for all figures: one line for each kind of block, quantity or axis with its colour; without another wish of the user, the set of `common.md`, section 7 (C18)>
 
 ## The final model and its components
 <the final model in one line: its scheme, its network, its loss, its data; the methods present this model first and the Results show it (M50)>

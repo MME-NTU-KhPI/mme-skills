@@ -42,8 +42,9 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | C13 | the scheme and its paragraph agree; the scheme of a process is a flowchart (M25, M54) | `chapters/methods.md`, `common.md` section 7 |
 | C14 | figure axes and units: a unit on every axis and colour bar, a unit that keeps the numbers short, a power of ten as ×10ⁿ and never the notation of a plotting program (R5, R6, R7) | `common.md` section 7, `chapters/results.md` |
 | C15 | each known formula, notation and method cited at its first use (R8) | `common.md`, `chapters/methods.md`, `whole-paper.md` |
-| C16 | the figure explains itself: the numbered steps of a process, the labels, values and units inside the picture, a legend of the symbols, one colour for one quantity, readable text (a rule of the user, 2026-12-19) | `common.md` section 7, `chapters/methods.md`, `chapters/results.md` |
+| C16 | the figure explains itself and holds no more than that: the numbered steps of a process, the names, units and symbols inside the picture, no settings or rules in it, no obvious label (a rule of the user, 2026-12-19 and 2026-12-21) | `common.md` section 7, `chapters/methods.md`, `chapters/results.md` |
 | C17 | a specialized renderer before a custom script; a screenshot of the view, not of the window; one image for views that fit together; a guide for each picture made by hand (a rule of the user, 2026-12-18 and 2026-12-19) | `common.md` section 7, `paper-brief.md`, `chapters/methods.md`, `chapters/results.md` |
+| C18 | the file, the size and the colours of a figure: vector with embedded fonts for a drawn figure, text of 7 pt or more, visible arrows, one colour for one kind of block (rules of the user, 2026-12-20 to 2026-12-24) | `common.md` section 7, `paper-brief.md`, `chapters/methods.md`, `chapters/results.md` |
 
 ## B. Reads like the model papers
 
@@ -68,7 +69,7 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | B17 | method and solver names (M21, M22, M32) | `common.md` |
 | B18 | the register: plain academic, neither a blog nor a treatise; defining inserts, chains of "of", textbook theory, coined names (M45; `scripts/register_check.py`) | `common.md`; `whole-paper.md` for the whole paper |
 | B19 | the level: grammar and general words inside B2 of the CEFR, the terms of the field exempt; clause subjects, cleft sentences, inversion, words above B2 (M46; `scripts/register_check.py`) | `common.md`; `whole-paper.md` for the whole paper |
-| B20 | texture: figures, formulas and tables carry what they can; no subsection of prose alone (M47; `scripts/texture_check.py`) | `common.md`; `chapters/methods.md`, `chapters/results.md`; `whole-paper.md` for the whole paper |
+| B20 | texture: figures, formulas and tables carry what they can; no subsection of prose alone (M47; `scripts/texture_check.py`); the expected kinds of figures, as far as the size allows (a rule of the user, 2026-12-24) | `common.md`; `chapters/methods.md`, `chapters/results.md`; `paper-plan.md` for the kinds of figures; `whole-paper.md` for the whole paper |
 | B21 | only the final result, no water: no sentence that repeats a table, no history, no unused variant or tool, one section for one kind of content (M48) | `common.md`; `chapters/methods.md`, `chapters/results.md`; `whole-paper.md` for the whole paper |
 | B22 | no code in the text: no command, option, flag, branch or commit ID in the body, a note, the data statement or the references; the setting in words, the command in the reference repository; a UML diagram stays (a rule of the user, 2026-12-22) | `common.md` sections 6 and 8, `chapters/methods.md`, `whole-paper.md`, `paper-brief.md` |
 
