@@ -43,7 +43,7 @@ The objective of this work is to ...
 
 ## Displays
 | number | what the display defines | chapter | cited in |
-<every numbered equation; the Results cite a compared quantity by this number>
+<every numbered equation; the Results cite a compared quantity by this number; for a quantity that the code computes, the file and the function, so that a reviewer can compare the two (C19)>
 
 ## Figures and tables
 | number | what it shows | data set (set, material, count) | file | cited first in |

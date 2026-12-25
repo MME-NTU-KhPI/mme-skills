@@ -11,7 +11,7 @@ description: >-
   MDPI or Visnyk, or asks whether a draft is ready to show. Use it even if the user only pastes a section and
   says "improve this".
 metadata:
-  version: "0.15.0"
+  version: "0.16.0"
 ---
 
 # Paper writer
@@ -97,7 +97,7 @@ The start message names:
 - the path of the paper brief;
 - the file of the chapter (or the pasted text) and, for the whole-paper reviewer, the files in reading order or the built PDF;
 - the venue, and the size for a draft;
-- where they exist: the cards folder (for the literature writer), and the outputs of the trace scripts with the claims file (for the reviewers, as "Review" says);
+- where they exist: the cards folder (for the literature writer), the outputs of the trace scripts with the claims file (for the reviewers, as "Review" says), and the code that computed the numbered displays (for the reviewers of the problem statement, the methods and the results, check C19);
 - what the role may write: a writer edits only its own chapter file, the literature writer also the cards of the works it reads, and a reviewer writes nothing.
 
 Give a reviewer the chapter, the brief and the files that its role file names (the body for the front matter, the Results for the Discussion, the earlier chapters for the Conclusions), never the writer's notes or your own opinion of the text: it must judge what the mentor will see. No tool limit stops a reviewer that writes, so guard the files yourself: where the session has a shell, record a checksum of each paper file before the reviewers start, compare after they return, and tell the user about a file that changed. An agent cannot start another agent, so every step returns to you. Start roles that do not depend on each other in one message. Do not render or replace a figure without the user's word; describe the change instead.
