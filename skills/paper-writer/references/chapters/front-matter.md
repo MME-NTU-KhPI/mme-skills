@@ -14,7 +14,7 @@ Needs, from the paper brief: the venue with its abstract limit and keyword form;
 
 **Title.** A noun phrase of 12 to 16 words with no verb, no colon and no acronym: object, effect, purpose. "Modeling Bass Guitar String Vibration with Frequency- and Fret-Dependent Damping for Real-Time Sound Generation" (VIB p. 1); "Application of computational intelligence methods for the heterogeneous material stress state evaluation" (HAIT 2022). List several candidate titles first, and let the authors pick one.
 
-**Abstract.** Four moves in this order: the aim, the method in a few steps, the main result, the use.
+**Abstract.** The order of IMRAD (M64, 2026-12-28): what the object is and why it matters, in one sentence or in the first half of one; the aim; the method in a few steps; the main results; the conclusion. The last sentence is a conclusion: what the results show, and the use that follows. The relevance is stated as a fact, not as a gap in the works of others. The model papers open on the aim itself, and the comment of the mentor outranks them where the reader of the venue does not know the object.
 
 - It opens on the aim: "This paper investigates the influence of non-uniform fiber distribution on the effective elastic properties of unidirectional fiber-reinforced composites." (P37 p. 1); "This paper presents a data-driven computational approach for identifying and reconstructing the actual yield surfaces of polycrystalline materials." (P9 p. 1); "This work is devoted to the creation of a surrogate model" (HAIT p. 1).
 - The method steps are in the present passive: "Based on the obtained statistical characteristics, regular and stochastic representative volume element (RVE) models are generated." (P37 p. 1)
@@ -37,7 +37,7 @@ Needs, from the paper brief: the venue with its abstract limit and keyword form;
 ## 5. What the reviewer checks
 
 - **B2.** The title is a noun phrase of 12 to 16 words with no colon.
-- **B3.** The abstract opens on the aim, gives the method steps, the main results with numbers and the use; it has the venue's length, no gap sentence and no citation.
+- **B3.** The abstract gives the relevance, the aim, the method steps, the main results with numbers and, as its last sentence, the conclusion with the use (M64); it has the venue's length, no gap sentence and no citation.
 - Each number and each name in the abstract and the title is found in the body and in the facts ledger, with the same value, unit, data set and condition (C4, C9). List every one that is not.
 - The keywords: 5 to 8, general to specific, the venue's separator; each is a term that the body uses.
 - The common checks of `common.md`, section 11.

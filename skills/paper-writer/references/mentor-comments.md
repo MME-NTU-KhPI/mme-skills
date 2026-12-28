@@ -1,6 +1,6 @@
 # The mentor's comments on drafts
 
-What a mentor asked for on drafts, with the date, in general form. In this skill, the mentor is the senior reader of a draft: a supervisor, a senior co-author or an internal reviewer. The 57 comments come from the reading of several drafts in 2026. The chapter briefs and `common.md` show what the model papers do; this file shows what a mentor demands of a draft, and a comment outranks the pattern of the model papers (`common.md`, section 1). Cite a comment by its ID and date when a draft, a fix or a review rests on it: "the mentor asked for this on 2026-11-06 (M10)". A remark that applies to one paper only stays out of this file; the plan of that paper holds it.
+What a mentor asked for on drafts, with the date, in general form. In this skill, the mentor is the senior reader of a draft: a supervisor, a senior co-author or an internal reviewer. The 65 comments come from the reading of several drafts in 2026. The chapter briefs and `common.md` show what the model papers do; this file shows what a mentor demands of a draft, and a comment outranks the pattern of the model papers (`common.md`, section 1). Cite a comment by its ID and date when a draft, a fix or a review rests on it: "the mentor asked for this on 2026-11-06 (M10)". A remark that applies to one paper only stays out of this file; the plan of that paper holds it.
 
 The comments of the referees of a journal on a submitted paper stand in `referee-comments.md` (R1 to R9).
 
@@ -69,6 +69,14 @@ The skill was split into chapter briefs on 2026-11-09. The "Where:" lines of the
 | M55 | `common.md` (section 5 "Symbols in the prose" and "Never"; section 7; section 11, C8), `template.md`, `review-checklist.md` (C8) |
 | M56 | `common.md` (section 2 "Only the final result"), `chapters/results.md` (A15), `whole-paper.md` (check 5), `paper-plan.md` (check 4), `paper-brief.md` (figures and tables), `template.md`, `review-checklist.md` (A15) |
 | M57 | `common.md` (section 7), `chapters/methods.md` (the data story, A16), `template.md`, `review-checklist.md` (A16) |
+| M58 | `common.md` (section 7 "One figure, one question"; section 11, C20), `chapters/methods.md` (C20), `chapters/results.md` (C20), `whole-paper.md` (check 2), `paper-plan.md` (the figures to expect, check 11), `template.md`, `review-checklist.md` (C20), `scripts/display_list.py` |
+| M59 | `common.md` (section 5 "The table of symbols"; section 11, C3), `whole-paper.md` (check 1), `paper-plan.md` (check 12), `paper-brief.md` (notation), `template.md`, `review-checklist.md` (C3) |
+| M60 | `common.md` (section 5 "The letter of a quantity"; section 11, C3), `paper-plan.md` (check 12), `paper-brief.md` (notation), `template.md`, `review-checklist.md` (C3) |
+| M61 | `common.md` (section 4), `chapters/methods.md` (equations and conventions, C10), `template.md`, `review-checklist.md` (C10) |
+| M62 | `common.md` (section 7), `chapters/methods.md` (C13), `template.md`, `review-checklist.md` (C13) |
+| M63 | `whole-paper.md` (check 5), `paper-plan.md` (check 12), `template.md`, `review-checklist.md` (B1) |
+| M64 | `chapters/front-matter.md` (the moves, B3), `template.md`, `review-checklist.md` (B3) |
+| M65 | `chapters/methods.md` (equations and conventions, C10), `template.md`, `review-checklist.md` (C10) |
 
 ## 2026-11-06. Round 1: a journal paper on a neural network that predicts stress fields, compared with a finite-element solver
 
@@ -219,3 +227,25 @@ The comments come from an automatic transcript of the meeting in Ukrainian, so t
 **M40, second rule line (2026-12-14).** Comment, made twice in the meeting: it is not clear how the iterations of one method are compared with the steps of the other, or whether they can be compared. Rule: before the steps of two methods are compared, the text says what one step does in each, what it costs (in operations or in time), and why the number of steps is a fair axis. If it is not, the comparison is made at equal time or at equal cost. Where: `chapters/results.md`; checklist A8.
 
 What passed on 2026-12-14: the figure of the periodic cell, and the summation node in the scheme of the model. The draft "started to look like a paper".
+
+## 2026-12-28. The same journal draft, printed (marks on the pages and a written verdict)
+
+The remarks and the marks are in Ukrainian, so the wording below is a translation in general form. The verdict: up to the chapter on the method the paper reads well, and overall it is "not bad at all". In that chapter "similar diagrams and descriptions begin, and I no longer know whether this is a repeat or some refinement". This irritates, "because there is no main idea", and the end of the paper no longer convinces.
+
+**M58. Similar figures need a main idea and a stated difference.** Comment: the verdict above. The chapter held more than ten schemes, and the same step of the method stood in several of them. Each had entered the paper alone and with a reason, and no reader of the draft had compared them. Rule: no figure and no table repeats another, and each answers one question that no other item answers. A chapter with several schemes opens with its main idea, goes from the whole to the part, and says what each scheme adds to the one before. A repeat is merged, and no fact gets lost (the user, on the same day). Extends M50 and M48, and it bounds M47: more figures, but no figure twice. Where: `common.md`, sections 7 and 11; `chapters/methods.md`; `chapters/results.md`; `whole-paper.md`, check 2; `paper-plan.md`, check 11; `paper-brief.md`; `scripts/display_list.py`; checklist C20.
+
+**M59. A table of symbols at the start.** Comment: "I would make a table at the start, quantity and description, so that it is easier to read". Rule: a paper with more than about 15 symbols has a table of the symbols with their descriptions and units before the Introduction, or at the place that the venue names. The bound of 15 is a choice of this skill. Where: `common.md`, sections 5 and 11; `whole-paper.md`, check 1; `paper-plan.md`, check 12; `paper-brief.md`; checklist C3.
+
+**M60. The usual letter for a quantity.** Comment on a capital E for the macroscopic strain: "not the best idea"; the logic is understood, and it still irritates. Rule: a quantity keeps the letter of its field, and the value for the whole body takes a bar, a hat or a subscript. Where: `common.md`, sections 5 and 11; `paper-plan.md`, check 12; `paper-brief.md`; checklist C3.
+
+**M61. The definition directly below its formula.** Mark at a loss function: "is there an explanation?". Its "where" clause stood in the paper, behind four pages of figures. Rule: nothing stands between a display and the definitions of its symbols. Extends M14. Where: `common.md`, section 4; `chapters/methods.md`; checklist C10.
+
+**M62. Begin and end, input and output, at every level.** Marks: a begin and an end at the scheme of one step; "input" and "output" at the frame of one layer inside the scheme of the network. Rule: the rule of M54 holds also for the scheme of a part. Extends M54. Where: `common.md`, section 7; `chapters/methods.md`; checklist C13.
+
+**M63. No section for a few sentences, and a heading that says what is evaluated.** Marks: a subsection on the implementation "needs no section of its own"; the heading "Speed" becomes "evaluation of the computational speed". Rule: a subsection of a few sentences joins its neighbour, and its figures stand beside the text that they serve. A heading names what its section shows or evaluates. Where: `whole-paper.md`, check 5; `paper-plan.md`, check 12; checklist B1.
+
+**M64. The abstract in the order of IMRAD.** Mark: "IMRAD", with the order introduction, relevance, method, results, conclusion. Rule: the abstract says what the object is and why it matters, then the aim, the method, the results with numbers, and it ends with a conclusion. It still states no gap in the works of others (a rule of this skill). Where: `chapters/front-matter.md`; checklist B3.
+
+**M65. The sign of a product.** Mark between two factors of a formula, and again in the scheme of the same formula: "plus or dot?". Rule: where two factors stand side by side and a reader can take them for a sum or a list, the product has its sign. Where: `chapters/methods.md`; checklist C10.
+
+Three marks repeat earlier comments: "What is 3M?" at a count inside a formula (M34: a count is derived from its factors, also when it stands in a formula); "Where does this value come from?" at a constant in a caption (M36); a rounded mean of a count of iterations, "3.5", which the text replaces with "between 3 and 4" (a count has whole values).

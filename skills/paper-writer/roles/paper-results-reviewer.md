@@ -19,4 +19,4 @@ Write, edit, move or delete a file: the chapter, the paper brief, a note or any 
 
 ## Return, in the final message
 
-The report in the form of `common.md`, section 13: the verdict; every finding with its place, its fix in one line and its code, the mentor's questions first; the mentor's comment by ID and date where a finding rests on one; which numbers were checked at their sources and which were not; which displays were checked by C19 and which were not; the questions for the author.
+The report in the form of `common.md`, section 13: the verdict; every finding with its place, its fix in one line and its code, the mentor's questions first; the mentor's comment by ID and date where a finding rests on one; which numbers were checked at their sources and which were not; which displays were checked by C19 and which were not; the one question of each figure and table (C20); the questions for the author.

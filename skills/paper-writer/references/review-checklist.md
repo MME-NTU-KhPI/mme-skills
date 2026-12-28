@@ -29,31 +29,32 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 |---|---|---|
 | C1 | numbering and cross-references | `common.md` inside a chapter; `whole-paper.md` across the paper |
 | C2 | citations point to the right entries; each entry is cited and real; each cited work has its source card (`scripts/cite_check.py`) | `chapters/literature-review.md`, `whole-paper.md` |
-| C3 | each symbol defined once, with one meaning and one unit; one letter, one meaning in the whole paper, also as a subscript or an index (a rule of the user, 2026-12-14; `scripts/symbol_check.py`) | `common.md`, `whole-paper.md`, `paper-brief.md` |
+| C3 | each symbol defined once, with one meaning and one unit; one letter, one meaning in the whole paper, also as a subscript or an index (a rule of the user, 2026-12-14; `scripts/symbol_check.py`); the usual letter of the field (M60); a table of symbols at the start (M59) | `common.md`, `whole-paper.md`, `paper-brief.md` |
 | C4 | numbers agree everywhere; one number of decimals for one kind of quantity (R4) | `common.md` inside a chapter; `whole-paper.md` across the paper |
 | C5 | nothing new in the Conclusions | `chapters/conclusions.md` |
 | C6 | every number from a named source (`scripts/number_trace.py`) | `common.md` |
 | C7 | claims match the evidence; a statement about a cited work matches its card | `common.md` |
 | C8 | captions, columns and blocks; a load case with its physical name beside its symbol (M4, M41, M42, M43, M55) | `common.md` section 7, `chapters/results.md` |
 | C9 | one term for one thing | `common.md`, `whole-paper.md` |
-| C10 | equations: introduced, derived, one relation per display, a "where" clause that only defines; compared quantities as numbered displays; procedures as steps; a theory with its purpose, whole or cut to what is used; the objective first, as one formula (M3, M13, M14, M37, M38, M51, M52) | `chapters/methods.md` |
+| C10 | equations: introduced, derived, one relation per display, a "where" clause that only defines; compared quantities as numbered displays; procedures as steps; a theory with its purpose, whole or cut to what is used; the objective first, as one formula; the definitions directly below the display (M61); a product with its sign where it can be misread (M65) (M3, M13, M14, M37, M38, M51, M52) | `chapters/methods.md` |
 | C11 | conventions once, with what follows from them (M12, M15) | `chapters/methods.md` |
 | C12 | vectors and components in a display; limits over and under; a stress weighted by strains (M24, M28, M44) | `chapters/methods.md` |
-| C13 | the scheme and its paragraph agree; the scheme of a process is a flowchart (M25, M54) | `chapters/methods.md`, `common.md` section 7 |
+| C13 | the scheme and its paragraph agree; the scheme of a process is a flowchart; begin and end, input and output at every level (M25, M54, M62) | `chapters/methods.md`, `common.md` section 7 |
 | C14 | figure axes and units: a unit on every axis and colour bar, a unit that keeps the numbers short, a power of ten as ×10ⁿ and never the notation of a plotting program (R5, R6, R7) | `common.md` section 7, `chapters/results.md` |
 | C15 | each known formula, notation and method cited at its first use (R8) | `common.md`, `chapters/methods.md`, `whole-paper.md` |
 | C19 | each formula is correct: derived again or compared with its source, signs, units and ranges, a simple case with a known answer, the code that computed the results, and the same formula in every place (a rule of the user, 2026-12-25) | `chapters/methods.md`; `whole-paper.md` for the places across the paper |
 | C16 | the figure explains itself and holds no more than that: the numbered steps of a process, the names, units and symbols inside the picture, no settings or rules in it, no obvious label (a rule of the user, 2026-12-19 and 2026-12-21) | `common.md` section 7, `chapters/methods.md`, `chapters/results.md` |
 | C17 | a specialized renderer before a custom script; a screenshot of the view, not of the window; one image for views that fit together; a guide for each picture made by hand (a rule of the user, 2026-12-18 and 2026-12-19) | `common.md` section 7, `paper-brief.md`, `chapters/methods.md`, `chapters/results.md` |
 | C18 | the file, the size and the colours of a figure: vector with embedded fonts for a drawn figure, text of 7 pt or more, visible arrows, one colour for one kind of block (rules of the user, 2026-12-20 to 2026-12-24) | `common.md` section 7, `paper-brief.md`, `chapters/methods.md`, `chapters/results.md` |
+| C20 | no figure and no table repeats another: one question for each item, figure with figure, table with table, table with figure; similar schemes with their difference stated; a repeat is merged with a list "fact, new place" (M58; a rule of the user, 2026-12-28; `scripts/display_list.py`) | `common.md` sections 7 and 11, `chapters/methods.md`, `chapters/results.md`, `whole-paper.md`, `paper-plan.md`, `paper-brief.md` |
 
 ## B. Reads like the model papers
 
 | code | the check | owner |
 |---|---|---|
-| B1 | the chapter order of the template or the venue; the application of the model as a section of the results (M49) | `whole-paper.md`, `chapters/results.md` |
+| B1 | the chapter order of the template or the venue; the application of the model as a section of the results (M49); no section for a few sentences, and a heading that names what the section evaluates (M63) | `whole-paper.md`, `chapters/results.md` |
 | B2 | the title: a noun phrase of 12 to 16 words, no colon | `chapters/front-matter.md` |
-| B3 | the abstract: aim, method steps, results with numbers, use; no gap, no citation | `chapters/front-matter.md` |
+| B3 | the abstract: relevance, aim, method steps, results with numbers, conclusion with the use; no gap, no citation (M64) | `chapters/front-matter.md` |
 | B4 | the Introduction: importance, "However," the gap, the need, what this work does | `chapters/introduction.md` |
 | B5 | the form of the review (M6, M7, M27) | `chapters/literature-review.md` |
 | B6 | the methods as named blocks in the present passive | `chapters/methods.md` |

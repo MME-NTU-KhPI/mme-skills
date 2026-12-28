@@ -9,7 +9,7 @@ A skill is a folder with a `SKILL.md` file in it: instructions Claude loads when
 | Skill | Use |
 |---|---|
 | `humanizer` | Rewrites AI-sounding text so it reads naturally. |
-| `paper-writer` | Plans, drafts, revises and reviews scientific papers in plain academic English: a chapter template, a writer and a reviewer for each chapter, 57 comments of a mentor on drafts and 9 comments of journal referees as rules. A structure plan that the user approves comes before any draft. |
+| `paper-writer` | Plans, drafts, revises and reviews scientific papers in plain academic English: a chapter template, a writer and a reviewer for each chapter, 65 comments of a mentor on drafts and 9 comments of journal referees as rules. A structure plan that the user approves comes before any draft. |
 
 `paper-writer` works as a team of 17 roles: a writer and a reviewer for each of the eight chapter roles, and one reviewer of the whole paper. Each role is a short file in the folder `roles/` of the skill, so the skill folder is complete by itself and installs no agent. In Claude Code the skill starts the built-in general agent for each role. In a session that cannot start an agent, the session plays each role in turn.
 
@@ -36,7 +36,7 @@ A skill is a folder with a `SKILL.md` file in it: instructions Claude loads when
         |-- SKILL.md               # The page of the dispatcher
         |-- roles/                 # The 17 roles, one file each
         |-- references/            # The rules, loaded on demand
-        |-- scripts/               # Six check scripts for a draft and for the author's edits
+        |-- scripts/               # Seven check scripts for a draft and for the author's edits
 ```
 
 ## Installation

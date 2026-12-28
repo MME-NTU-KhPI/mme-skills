@@ -39,14 +39,15 @@ The objective of this work is to ...
 
 ## Notation
 | symbol (as typeset) | meaning | unit | first defined in |
-<every symbol of every chapter and of the supplement, filled before any writer runs. One letter has one meaning in the whole paper, also as a subscript and as an index (C3, a rule of the user of 2026-12-14): where two fields of the paper use one letter, the field of the venue keeps it and the other field takes its next standard letter, settled here. A writer proposes a new symbol in its return and does not choose the letter. After a rename by script, run `scripts/symbol_check.py` again>
+<every symbol of every chapter and of the supplement, filled before any writer runs. Each quantity has the usual letter of its field (M60). The table of symbols at the start of the paper comes from this table (M59). One letter has one meaning in the whole paper, also as a subscript and as an index (C3, a rule of the user of 2026-12-14): where two fields of the paper use one letter, the field of the venue keeps it and the other field takes its next standard letter, settled here. A writer proposes a new symbol in its return and does not choose the letter. After a rename by script, run `scripts/symbol_check.py` again>
 
 ## Displays
 | number | what the display defines | chapter | cited in |
 <every numbered equation; the Results cite a compared quantity by this number; for a quantity that the code computes, the file and the function, so that a reviewer can compare the two (C19)>
 
 ## Figures and tables
-| number | what it shows | data set (set, material, count) | file | cited first in |
+| number | what it shows | the one question that it answers | data set (set, material, count) | file | cited first in |
+<no two rows have one question; a new row is compared with all others before the item is drawn, also when the user or a co-author asks for it (C20, a rule of the user of 2026-12-28)>
 <each subsection of the methods and of the results has at least one figure, table or display here, or the reason why none can carry its content (M47)>
 <the data set has a figure of one or two samples with their fields, and its statistics (M53); each result that the aim or a task promises has a figure of its own (M56); a picture that the user makes by hand, such as a screenshot of a program, is marked "by hand"; the file column names the program that draws each figure, and a custom script only with the reason why no specialized program can draw it (C17); the kinds of figures follow `paper-plan.md`, section "The figures to expect">
 <the colours, once for all figures: one line for each kind of block, quantity or axis with its colour; without another wish of the user, the set of `common.md`, section 7 (C18)>

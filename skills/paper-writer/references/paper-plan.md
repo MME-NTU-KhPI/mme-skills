@@ -89,7 +89,8 @@ A rule of the user of 2026-12-24: the plan names the kinds of images that the pa
 | 3, where the software is a part of the work | UML diagrams: components, classes, sequence, activity | methods |
 
 - A kind without content in the study is left out. The list never asks for a new experiment.
-- One picture shows one thing once. A figure that only repeats another figure or a table is not planned.
+- One picture shows one thing once (C20; a rule of the user, 2026-12-28). A figure that only repeats another figure or a table is not planned. The table names kinds of content, not a number of figures: one figure may cover two kinds, for example the scheme of the whole model with one step in detail, or the workflow with the use of the trained model.
+- Beside each planned figure and table, write the one question that it answers. Two items with one question become one item.
 - A figure takes the place of the prose that describes the same thing (M47). It does not take over the settings of a table (`common.md`, section 7, C16).
 - When an expected kind has content and does not enter the plan, tell the user which one and why.
 
@@ -107,6 +108,11 @@ Each answer must be yes. The first four are the mentor's own comments on a plan.
 8. **The items exist.** Each item marked "draft" or "rendered" exists under that number or in that file. Each item marked "new" has its data in the record of the study. No figure is rendered for a plan without the user's word.
 9. **The size.** The sections fit the size that the user gave. A paper that is too long loses sections in the plan, not sentences in the text.
 10. **The letters.** Where the paper joins two fields, the plan lists the letters that both fields use and gives each to one meaning (C3, a rule of the user of 2026-12-14).
+
+11. **No repeats (C20).** Each figure and each table of the plan answers one question that no other item answers (M58). Compare all pairs, also a scheme with a UML diagram, and a table with the figure of its values. A chapter with three or more schemes says what each adds to the one before.
+12. **The symbols and the headings.** A paper with more than about 15 symbols has a table of symbols before the Introduction or at the place of the venue (M59), and each quantity has the usual letter of its field (M60). No subsection is planned for a few sentences, and each heading names what its section shows or evaluates (M63).
+
+A figure or a table that is added after the approval passes check 11 again before it is drawn, also when the user asked for it.
 
 Report to the user each check that fails and that you cannot repair without a decision.
 
