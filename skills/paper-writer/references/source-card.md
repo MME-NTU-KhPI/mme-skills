@@ -20,6 +20,7 @@ Reference: <authors, year, title, venue>
 DOI: <doi or "none">
 Read at: <full text | abstract | metadata>
 Read on: <YYYY-MM-DD>
+Origin: <the country of the publisher; the country of each affiliation of the authors>
 
 ## Claims used in the paper
 | claim | quote (at most 25 words) | page or section |
@@ -33,6 +34,7 @@ Read on: <YYYY-MM-DD>
 ## The rules of a card
 
 - "Read at" says how far the work was read: the full text, the abstract only, or the metadata only (the record at the DOI or the arXiv number). A claim of the paper never rests on a card read at metadata. A card read at the abstract carries no number and no detail beyond the abstract.
+- "Origin" gives the countries for the check C21 (`common.md`, section 8), taken from the work or its record and never from the names of the authors. A work that C21 excludes is not cited and gets no card.
 - Each claim that the paper makes about the work has one row, with a quote copied from the work and its page, section, table or figure. A quote is at most 25 words: it proves the claim, it does not copy the work. A quote is never translated or rephrased.
 - A number taken from a work stands in its quote, with its unit and its condition.
 - "What it did not do" carries the gap sentences of the review (A6, M1). A "was not" statement needs the full text, or a place in the abstract that shows it.
@@ -44,4 +46,4 @@ Read on: <YYYY-MM-DD>
 python3 -I scripts/cite_check.py --cards <cards folder> --bib <refs.bib> --claims <claims.md> <chapter files>
 ```
 
-It reports each citation key without a card or without a bib entry, each card without a "Read at" line, each sentence that cites a card read at metadata, and each direct quotation that no quote of a cited card holds. With `--claims` it writes one entry for each sentence with a citation, followed by the claims of each cited card: the literature reviewer judges each sentence against its card from that list, and reads the work only where the card does not cover the sentence.
+It reports each citation key without a card or without a bib entry, each card without a "Read at" line or an "Origin" line, each card whose origin C21 excludes, each sentence that cites a card read at metadata, and each direct quotation that no quote of a cited card holds. With `--claims` it writes one entry for each sentence with a citation, followed by the claims of each cited card: the literature reviewer judges each sentence against its card from that list, and reads the work only where the card does not cover the sentence.

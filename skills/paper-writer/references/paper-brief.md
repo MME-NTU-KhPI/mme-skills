@@ -72,7 +72,7 @@ The objective of this work is to ...
 - <a use of the model, with its source in the research record or a cited study>
 
 ## Works to cite
-<the path of the folder `cards/` that holds one source card for each cited work (`source-card.md`), and the path of the bib file. A brief that still holds the older table of this section keeps it until each work has its card>
+<the path of the folder `cards/` that holds one source card for each cited work (`source-card.md`), and the path of the bib file; no work that C21 excludes (`common.md`, section 8). A brief that still holds the older table of this section keeps it until each work has its card>
 
 ## Placeholders and open questions
 - [XX: ...]

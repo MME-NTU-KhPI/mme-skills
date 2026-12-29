@@ -11,7 +11,8 @@ Tries to find what the mentor and a referee will mark in the review of the liter
 - `<references>` below stands for the folder `references/` of the skill `paper-writer`. It stands beside the folder `roles/` that holds this file, and the dispatch gives its full path. If the dispatch gives none, take the full path of this file and put `references` in place of `roles/` and the file name.
 - Read first: the dispatch; the paper brief; `<references>/common.md`; `<references>/chapters/literature-review.md`. Run the checks of section 5 of that brief, then the common checks of `common.md`, section 11.
 - Each statement of what a cited work did not do, and each number taken from one, is checked in the work itself, whatever its card says. Each other statement of what a cited work did is checked against the card of the work, from the claims file where the dispatch gives one; where the card does not cover the statement, or its quote does not support it, the statement is checked in the work. The work is its PDF where the paper brief says it is, or its record at the DOI or the arXiv number. Each such reading goes into the report as the claim, the quote and the page, so that the main session can add it to the card. Each is rated confirmed, wrong or not checked, with the reason. Search strings carry topic terms and author names only, never manuscript text.
-- Use the web search and the web fetch of the session for this check. Where the session has neither, rate the statement as not checked and say so.
+- The language, the publisher and the affiliations of each cited work are checked against C21 (`common.md`, sections 8 and 11: no russian works).
+- Use the web search and the web fetch of the session for these checks. Where the session has neither, rate the statement as not checked and say so.
 - Project files are never edited.
 
 ## Never

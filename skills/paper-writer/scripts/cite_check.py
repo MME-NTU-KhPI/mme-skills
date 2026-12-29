@@ -12,6 +12,7 @@ Usage: python3 -I cite_check.py --cards DIR [--bib FILE.bib] [--claims OUT.md] T
       DOI: <doi or "none">
       Read at: <full text | abstract | metadata>
       Read on: <YYYY-MM-DD>
+      Origin: <the country of the publisher; the country of each affiliation of the authors>
       ## Claims used in the paper
       | claim | quote (at most 25 words) | page or section |
       |---|---|---|
@@ -28,8 +29,8 @@ optional [..] arguments and comma-separated keys; pandoc [@a; @b], [@a, p. 5], [
 one place. Numbered citations ([12]) cannot be matched to a card and are not read.
 
 Errors: a key with no card (and, with --bib, no bib entry); a card with no "Read at:" line or a value that is not full text,
-abstract or metadata; a sentence that cites a card read at metadata; a quotation of 6 or more words that is not in a
-cited card. Warnings: a card with no claims row, a row with no page or section, a quote of more than 25 words; with --bib, a
+abstract or metadata; a card whose "Origin:" line names russia (C21); a sentence that cites a card read at metadata; a quotation of 6 or more words that is not in a
+cited card. Warnings: a card with no "Origin:" line; a card with no claims row, a row with no page or section, a quote of more than 25 words; with --bib, a
 card with no bib entry and a bib entry that no text cites; a sentence with a number that
 cites a card read at abstract; a quotation with no citation in its sentence.
 
@@ -235,6 +236,12 @@ class Card:
                     self.read_at = ""
         if self.read_at is None:
             self.issues.append((1, "error", 'card has no "Read at:" line'))
+        origin = next(((i, m.group(1)) for i, ln in enumerate(lines, 1)
+                       if (m := re.match(r"\s*Origin:\s*([^<\s].*)$", ln, re.I))), None)
+        if origin is None:
+            self.issues.append((1, "warning", 'card has no "Origin:" line (C21)'))
+        elif re.search(r"\brussia", origin[1], re.I):
+            self.issues.append((origin[0], "error", "origin in russia: the work is not cited (C21)"))
         sec, claims_line = None, 1
         for i, ln in enumerate(lines, 1):
             h = re.match(r"\s*#{1,6}\s*(.*?)\s*$", ln)

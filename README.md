@@ -104,6 +104,7 @@ The skill writes no draft before you approve the structure plan of the paper. Sa
 - It invents no number, citation or reason. A missing one becomes a marked placeholder, for example `[XX: funding]`.
 - It renders or replaces no figure without your word. It describes the change instead.
 - It starts no draft without the approved structure plan.
+- It cites no russian work: none in the russian language, none from a publisher in russia and none with an author from an institution in russia.
 
 ### Cost
 

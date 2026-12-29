@@ -21,11 +21,15 @@ Q_DASH = "the stress rises by 5-10 percent in the thin layers of the sample"
 Q_ACCENT = "the M\u00fcller model predicts the stress field with an error of two percent"
 
 
-def card_text(key, read_at="full text", rows=(("networks learn stress fields", Q, "p. 5"),), didnot="It did not test steel."):
+def card_text(key, read_at="full text", rows=(("networks learn stress fields", Q, "p. 5"),), didnot="It did not test steel.",
+              origin="Netherlands; Germany, Ukraine"):
     lines = [f"# {key}", "", "Reference: A. Author, 2019, A title, A journal", "DOI: none"]
     if read_at is not None:
         lines.append(f"Read at: {read_at}")
-    lines += ["Read on: 2026-12-18", "", "## Claims used in the paper",
+    lines.append("Read on: 2026-12-18")
+    if origin is not None:
+        lines.append(f"Origin: {origin}")
+    lines += ["", "## Claims used in the paper",
               "| claim | quote (at most 25 words) | page or section |", "|---|---|---|"]
     lines += [f"| {c} | {q} | {p} |" for c, q, p in rows]
     lines += ["", "## What it did not do", didnot, ""]
@@ -194,6 +198,24 @@ def test_card_form(capsys, tmp_path):
     assert f"{d}/nopage.md:" in warns and "no page or section" in warns
     assert f"{d}/longq.md:" in warns and "26 words" in warns
     assert "edge25" not in out
+
+
+def test_origin_of_a_card(capsys, tmp_path):
+    cards = {
+        "good": card_text("good"),
+        "publisher": card_text("publisher", origin="russia; Germany"),
+        "affiliation": card_text("affiliation", origin="USA; France, " + "russian federation".title()),
+        "prussian": card_text("prussian", origin="USA; Prussian Academy, Germany"),
+        "none": card_text("none", origin=None),
+        "template": card_text("template", origin="<the country of the publisher; the country of each affiliation>"),
+    }
+    code, out, _, d = run(capsys, tmp_path, "No citation here.\n", cards=cards)
+    assert code == 1
+    errs, warns = sections(out)["Errors"], sections(out)["Warnings"]
+    assert len(errs) == 2 and len(warns) == 2
+    assert all("(C21)" in e for e in errs + warns)
+    assert any(f"{d}/publisher.md:7:" in e for e in errs) and any("/affiliation.md:7:" in e for e in errs)
+    assert any("/none.md:" in w for w in warns) and any("/template.md:" in w for w in warns)
 
 
 def test_template_row_is_no_claim(capsys, tmp_path):

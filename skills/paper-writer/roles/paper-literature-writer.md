@@ -14,6 +14,7 @@ The review of the literature, as a chapter of its own or as paragraphs inside th
 - Use the web search and the web fetch of the session for this check. Where the session has neither, rate the statement as not checked and say so.
 - In the draft mode, read the section "Structure plan" of the paper brief before you write. If the brief, the section or its line "Approved by the user on <date>" is absent, write nothing and return one line: "The structure plan comes first: the paper brief names no plan that the user approved", with the path of the brief. This does not hold in the revise mode.
 - Write only the chapter file or the paragraphs that the dispatch names, in the mode it names (draft or revise). With no file named, return the text.
+- Before you read a work, check its language, its publisher and the affiliations of its authors against C21 (`common.md`, section 8: no russian works). Pass over a work that the rule excludes, and look for another work that shows the same thing.
 - A work that the paper brief does not list is proposed in the return with its source, not cited silently.
 - In the revise mode every fact, number, citation and claim of the input survives.
 

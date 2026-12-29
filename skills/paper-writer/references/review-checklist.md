@@ -47,6 +47,7 @@ Each check of a mentor-style review has a code, so that the user can answer "fix
 | C17 | a specialized renderer before a custom script; a screenshot of the view, not of the window; one image for views that fit together; a guide for each picture made by hand (a rule of the user, 2026-12-18 and 2026-12-19) | `common.md` section 7, `paper-brief.md`, `chapters/methods.md`, `chapters/results.md` |
 | C18 | the file, the size and the colours of a figure: vector with embedded fonts for a drawn figure, text of 7 pt or more, visible arrows, one colour for one kind of block (rules of the user, 2026-12-20 to 2026-12-24) | `common.md` section 7, `paper-brief.md`, `chapters/methods.md`, `chapters/results.md` |
 | C20 | no figure and no table repeats another: one question for each item, figure with figure, table with table, table with figure; similar schemes with their difference stated; a repeat is merged with a list "fact, new place" (M58; a rule of the user, 2026-12-28; `scripts/display_list.py`) | `common.md` sections 7 and 11, `chapters/methods.md`, `chapters/results.md`, `whole-paper.md`, `paper-plan.md`, `paper-brief.md` |
+| C21 | no russian works: the language, the publisher and the affiliations of each cited work (a rule of the user, 2026-12-29; `scripts/cite_check.py`) | `common.md` sections 8 and 11, `chapters/literature-review.md`, `whole-paper.md`, `source-card.md` |
 
 ## B. Reads like the model papers
 
